@@ -1,0 +1,18 @@
+# Allowlist mode: only track the English README, comparison screenshots, and final translation files.
+# Never commit ROMs/ISOs, binary dumps, patches (distributed via Releases), logs, or internal scripts.
+*
+!.gitignore
+!README.md
+
+!comparativo/
+comparativo/*
+!comparativo/*.png
+
+!textos/
+textos/*
+!textos/traducao_revisada/
+textos/traducao_revisada/*
+!textos/traducao_revisada/saida/
+textos/traducao_revisada/saida/*
+!textos/traducao_revisada/saida/*.jsonl
+!textos/traducao_revisada/saida/*.tsv

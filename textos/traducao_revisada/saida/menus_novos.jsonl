@@ -1,0 +1,281 @@
+{"bloco": 3, "offset": 3466, "hex": "8a3888563e89238863", "original": "猫捜し依頼", "traducao": "Find the Cat"}
+{"bloco": 3, "offset": 3476, "hex": "8a388856887e885d", "original": "猫捜索中", "traducao": "Cat Hunt"}
+{"bloco": 3, "offset": 3485, "hex": "8a384b32652f46", "original": "猫つかまえた", "traducao": "Got the Cat"}
+{"bloco": 3, "offset": 3493, "hex": "88838a398819897e71", "original": "式典見送り", "traducao": "Ceremony Send-Off"}
+{"bloco": 3, "offset": 3503, "hex": "b1bcaddab0890789c06872", "original": "アシュレー目覚める", "traducao": "Ashley Wakes Up"}
+{"bloco": 3, "offset": 3515, "hex": "d8d9b68a3a890f525172", "original": "リルカ仲間になる", "traducao": "Lilka Joins"}
+{"bloco": 4, "offset": 3280, "hex": "cfd8c55588928a33", "original": "マリナの部屋", "traducao": "Marina's Room"}
+{"bloco": 4, "offset": 3289, "hex": "88278818", "original": "出発", "traducao": "Depart"}
+{"bloco": 4, "offset": 3294, "hex": "cfd8c58a348a35", "original": "マリナ拒絶", "traducao": "Marina Refuses"}
+{"bloco": 4, "offset": 3302, "hex": "89d0767372c3a8d1", "original": "狙われるティム", "traducao": "Tim Targeted"}
+{"bloco": 4, "offset": 3311, "hex": "826b826e8275826482778251b1bcaddab0", "original": "ＬＯＶＥＸ２アシュレー", "traducao": "Love x2 Ashley"}
+{"bloco": 4, "offset": 3338, "hex": "cfd8c54fcfd8b18378d9", "original": "マリナとマリアベル", "traducao": "Marina & Marivel"}
+{"bloco": 4, "offset": 3349, "hex": "884b8839884c33886b8839", "original": "感応石が反応", "traducao": "Sensor Stone Reacts"}
+{"bloco": 4, "offset": 3361, "hex": "b48373dbb0834f8148", "original": "エピローグ？", "traducao": "Epilogue?"}
+{"bloco": 4, "offset": 3371, "hex": "88278818889d", "original": "出発前", "traducao": "Before Departure"}
+{"bloco": 4, "offset": 3378, "hex": "b1d9cca7b2d988bc884a", "original": "アルファイル戦後", "traducao": "After Alphael"}
+{"bloco": 5, "offset": 1888, "hex": "bbd0afc4", "original": "サミット", "traducao": "Summit"}
+{"bloco": 5, "offset": 1893, "hex": "89d3885a885b", "original": "船入手", "traducao": "Get the Ship"}
+{"bloco": 5, "offset": 1900, "hex": "c08375daafc4885a885b", "original": "タブレット入手", "traducao": "Get the Tablet"}
+{"bloco": 5, "offset": 1911, "hex": "c9b0cfd9bdc0b0c4", "original": "ノーマルスタート", "traducao": "Normal Start"}
+{"bloco": 6, "offset": 9642, "hex": "81963b8a2c88532b46473865427a", "original": "＊ご利用いただけません", "traducao": "* Not available."}
+{"bloco": 6, "offset": 34931, "hex": "c9b0cfd9bdc0b0c4", "original": "ノーマルスタート", "traducao": "Normal Start"}
+{"bloco": 6, "offset": 34940, "hex": "896d8b97528bab734688ba55b28378ddc4", "original": "最初に訪れた時のイベント", "traducao": "First Visit Event"}
+{"bloco": 6, "offset": 34958, "hex": "88f988eb8b9682608271826c827289768969", "original": "第一期ＡＲＭＳ結成", "traducao": "First ARMS Formed"}
+{"bloco": 6, "offset": 34977, "hex": "8a548a55880f881089ba8a2f", "original": "国境問題会議", "traducao": "Border Issue Meeting"}
+{"bloco": 6, "offset": 34990, "hex": "d7b28375d8ccdab8c0b08811885288d58bac", "original": "ライブリフレクター起動指令", "traducao": "Live Reflector Launch Order"}
+{"bloco": 6, "offset": 35009, "hex": "8351b0328148ced9bdc4328148", "original": "ゲーか？ホルストか？", "traducao": "Gee? Or Holst?"}
+{"bloco": 7, "offset": 9642, "hex": "81963b8a2c88532b46473865427a", "original": "＊ご利用いただけません", "traducao": "* Not available."}
+{"bloco": 7, "offset": 30399, "hex": "c9b0cfd9bdc0b0c4", "original": "ノーマルスタート", "traducao": "Normal Start"}
+{"bloco": 7, "offset": 30408, "hex": "b4cfd3b0c0b088118852897a8824", "original": "エマモーター起動準備", "traducao": "Emma Motor Startup Prep"}
+{"bloco": 7, "offset": 30423, "hex": "88cc88cd", "original": "迎撃", "traducao": "Intercept"}
+{"bloco": 7, "offset": 30428, "hex": "88b1b1d9cca7b4d988bc884a", "original": "対アルファエル戦後", "traducao": "After Alphael"}
+{"bloco": 7, "offset": 30441, "hex": "893f89cf8b62c3a8d1", "original": "自閉症ティム", "traducao": "Withdrawn Tim"}
+{"bloco": 7, "offset": 30451, "hex": "cca7d9834bb2b1bbd0afc4", "original": "ファルガイアサミット", "traducao": "Filgaia Summit"}
+{"bloco": 7, "offset": 30463, "hex": "b1d9cca7b4d9798b6372889d", "original": "アルファエルを殺る前", "traducao": "Before Killing Alphael"}
+{"bloco": 8, "offset": 9642, "hex": "81963b8a2c88532b46473865427a", "original": "＊ご利用いただけません", "traducao": "* Not available."}
+{"bloco": 8, "offset": 45716, "hex": "89b47172", "original": "降りる", "traducao": "Get Off"}
+{"bloco": 8, "offset": 45755, "hex": "c9b0cfd9bdc0b0c4", "original": "ノーマルスタート", "traducao": "Normal Start"}
+{"bloco": 8, "offset": 45764, "hex": "8375d7af8368517a4d835fafbeb06f51b0", "original": "ブラッドなんてダッセーよなー", "traducao": "Brad Is So Lame"}
+{"bloco": 8, "offset": 45782, "hex": "8375d7af8368d8bdc4d7", "original": "ブラッドリストラ", "traducao": "Brad Laid Off"}
+{"bloco": 8, "offset": 45793, "hex": "65322b482d8bee8a0f", "original": "まかいちう談義", "traducao": "\"Demon Bug\" Talk"}
+{"bloco": 8, "offset": 45803, "hex": "cfd8c54fb1d9c3b2bcb1", "original": "マリナとアルテイシア", "traducao": "Marina & Altaecia"}
+{"bloco": 8, "offset": 45814, "hex": "2f2f4a8148b1b08394a8dd834f4fb1d9c3b2bcb13381488149", "original": "ええっ？アーヴィングとアルテイシアが？！", "traducao": "What? Irving and Altaecia?!"}
+{"bloco": 9, "offset": 9642, "hex": "81963b8a2c88532b46473865427a", "original": "＊ご利用いただけません", "traducao": "* Not available."}
+{"bloco": 9, "offset": 45716, "hex": "89b47172", "original": "降りる", "traducao": "Get Off"}
+{"bloco": 9, "offset": 45755, "hex": "c9b0cfd9bdc0b0c4", "original": "ノーマルスタート", "traducao": "Normal Start"}
+{"bloco": 9, "offset": 45764, "hex": "884b8839884c89b889b9886b8839", "original": "感応石微弱反応", "traducao": "Weak Sensor Stone Reaction"}
+{"bloco": 9, "offset": 45779, "hex": "884b8839884c881c896b886b8839", "original": "感応石通常反応", "traducao": "Normal Sensor Stone Reaction"}
+{"bloco": 9, "offset": 45794, "hex": "8a6c886a895d88f4", "original": "天体異変", "traducao": "Strange Skies"}
+{"bloco": 9, "offset": 45803, "hex": "834bb08366a8b1dd52892f3a2d", "original": "ガーディアンに聞こう", "traducao": "Ask the Guardians"}
+{"bloco": 9, "offset": 45817, "hex": "8bdb8bdccfd8c5", "original": "誘拐マリナ", "traducao": "Marina Kidnapped"}
+{"bloco": 10, "offset": 9642, "hex": "81963b8a2c88532b46473865427a", "original": "＊ご利用いただけません", "traducao": "* Not available."}
+{"bloco": 10, "offset": 28827, "hex": "c9b0cfd9bdc0b0c4", "original": "ノーマルスタート", "traducao": "Normal Start"}
+{"bloco": 10, "offset": 28836, "hex": "5d732b3d28564b502d553e3666", "original": "ぶれいざぁはつどうのしくみ", "traducao": "How Blazer Activates"}
+{"bloco": 10, "offset": 28850, "hex": "b1bcaddab0517a328b1c2b", "original": "アシュレーなんか嫌い", "traducao": "I Hate Ashley"}
+{"bloco": 10, "offset": 28862, "hex": "8b598b5ab1bcaddab0", "original": "謹慎アシュレー", "traducao": "Ashley Grounded"}
+{"bloco": 10, "offset": 28872, "hex": "8368d78353dd7988194b385288143a2d8149", "original": "ドラゴンを見つけに行こう！", "traducao": "Let's Find the Dragon!"}
+{"bloco": 10, "offset": 28891, "hex": "dab2837cb2ddc45f", "original": "レイポイントへ", "traducao": "To the Ley Point"}
+{"bloco": 11, "offset": 9642, "hex": "81963b8a2c88532b46473865427a", "original": "＊ご利用いただけません", "traducao": "* Not available."}
+{"bloco": 11, "offset": 45716, "hex": "89b47172", "original": "降りる", "traducao": "Get Off"}
+{"bloco": 11, "offset": 45755, "hex": "c9b0cfd9bdc0b0c4", "original": "ノーマルスタート", "traducao": "Normal Start"}
+{"bloco": 11, "offset": 45764, "hex": "dab2837cb2ddc4883888ac", "original": "レイポイント解放", "traducao": "Ley Point Freed"}
+{"bloco": 11, "offset": 45776, "hex": "c4d78379835dcd8368dbdd8bf3885a", "original": "トラペゾヘドロン潜入", "traducao": "Into the Trapezohedron"}
+{"bloco": 11, "offset": 45792, "hex": "886b8bf489ba", "original": "反省会", "traducao": "Debriefing"}
+{"bloco": 11, "offset": 45799, "hex": "8394a7dad8b189278b25", "original": "ヴァレリア失踪", "traducao": "Valeria Vanishes"}
+{"bloco": 11, "offset": 45810, "hex": "88bc4a486a2d891a898a", "original": "戦っちゃう理由", "traducao": "Reason to Fight"}
+{"bloco": 13, "offset": 5813, "hex": "63746374b6c9dd", "original": "ぼろぼろカノン", "traducao": "Battered Kanon"}
+{"bloco": 16, "offset": 5429, "hex": "8a2b8a32b28378ddc4881972", "original": "冒頭イベント見る", "traducao": "See Opening Event"}
+{"bloco": 16, "offset": 5442, "hex": "890b8a33c3a8d1", "original": "生贄ティム", "traducao": "Tim the Sacrifice"}
+{"bloco": 16, "offset": 5450, "hex": "885c33896f767346884a79881972", "original": "空が食われた後を見る", "traducao": "See After the Sky Is Eaten"}
+{"bloco": 16, "offset": 5465, "hex": "c3a8d1898489d189048879", "original": "ティム決意表明", "traducao": "Tim's Resolve"}
+{"bloco": 17, "offset": 7001, "hex": "8a3288278a3388088a345288a47279881972", "original": "家出娘故郷に帰るを見る", "traducao": "See the Runaway Go Home"}
+{"bloco": 17, "offset": 7020, "hex": "cfb8da834bb05289ba2d", "original": "マクレガーに会う", "traducao": "Meet McGregor"}
+{"bloco": 17, "offset": 7031, "hex": "c3d8a855318a358a3679881972", "original": "テリィのお節介を見る", "traducao": "See Terry Meddle"}
+{"bloco": 17, "offset": 7045, "hex": "834fd7b3bd8394a7b2dd8818881979881972", "original": "グラウスヴァイン発見を見る", "traducao": "See Grausvain Found"}
+{"bloco": 19, "offset": 3030, "hex": "8375d7af836888842b88278251", "original": "ブラッド思い出２", "traducao": "Brad Memory 2"}
+{"bloco": 19, "offset": 3044, "hex": "8375d7af836888842b88278252", "original": "ブラッド思い出３", "traducao": "Brad Memory 3"}
+{"bloco": 19, "offset": 3058, "hex": "b6c9dd4f88b1898481498149", "original": "カノンと対決！！", "traducao": "Face Kanon!!"}
+{"bloco": 20, "offset": 2884, "hex": "c9b0cfd9", "original": "ノーマル", "traducao": "Normal"}
+{"bloco": 20, "offset": 2889, "hex": "318a32", "original": "お初", "traducao": "First"}
+{"bloco": 20, "offset": 2893, "hex": "ce836fb0b8d7ccc48a338a34", "original": "ホバークラフト改造", "traducao": "Hovercraft Upgrade"}
+{"bloco": 20, "offset": 2906, "hex": "8a358a368a37880b886a8998553188aa", "original": "三国協力体制のお話", "traducao": "Three-Nation Alliance Talk"}
+{"bloco": 20, "offset": 2923, "hex": "8a3889bc882b528814363188aa", "original": "活火山に行くお話", "traducao": "Active Volcano Talk"}
+{"bloco": 21, "offset": 7857, "hex": "881436885b798988678a328a33558a3444558250", "original": "行く手を阻む鋼鉄の棒その１", "traducao": "Steel Bars in the Way 1"}
+{"bloco": 21, "offset": 7878, "hex": "881436885b798988678a328a33558a3444558251", "original": "行く手を阻む鋼鉄の棒その２", "traducao": "Steel Bars in the Way 2"}
+{"bloco": 21, "offset": 7899, "hex": "b4dab7c3d982728276", "original": "エレキテルＳＷ", "traducao": "Elekiter Switch"}
+{"bloco": 21, "offset": 7909, "hex": "d7bd88928a35", "original": "ラス部屋", "traducao": "Last Room"}
+{"bloco": 22, "offset": 1241, "hex": "893489dd4e8266826e", "original": "電車でＧＯ", "traducao": "Go by Train"}
+{"bloco": 22, "offset": 1251, "hex": "88a488b8", "original": "帰還", "traducao": "Return"}
+{"bloco": 22, "offset": 1256, "hex": "886671", "original": "上り", "traducao": "Up"}
+{"bloco": 22, "offset": 1260, "hex": "89b571", "original": "下り", "traducao": "Down"}
+{"bloco": 22, "offset": 1264, "hex": "b28378ddc488a28837884a", "original": "イベント終了後", "traducao": "After the Event"}
+{"bloco": 24, "offset": 8393, "hex": "894f3972b5da", "original": "逃げるオレ", "traducao": "Me, Fleeing"}
+{"bloco": 24, "offset": 8400, "hex": "88842b882740b5da", "original": "思い出すオレ", "traducao": "Me, Remembering"}
+{"bloco": 24, "offset": 8409, "hex": "898b8a26798a3a72b5da", "original": "魔獣を殺るオレ", "traducao": "Me, Killing the Monster"}
+{"bloco": 24, "offset": 8420, "hex": "6546696b88842b882740b5da", "original": "またもや思い出すオレ", "traducao": "Me, Remembering Again"}
+{"bloco": 24, "offset": 8433, "hex": "8a3b71653672b5da", "original": "[8a3b]りまくるオレ", "traducao": "Me, Kicking Everything"}
+{"bloco": 25, "offset": 8481, "hex": "89268a3a8a3b8251", "original": "選択肢２", "traducao": "Choice 2"}
+{"bloco": 25, "offset": 8490, "hex": "3a7a513a4f694e34654089268a3a8a3b8252", "original": "こんなこともできます選択肢３", "traducao": "You Can Do This Too: Choice 3"}
+{"bloco": 25, "offset": 8509, "hex": "89268a3a8a3b8253", "original": "選択肢４", "traducao": "Choice 4"}
+{"bloco": 25, "offset": 8518, "hex": "89268a3a8a3b8254", "original": "選択肢５", "traducao": "Choice 5"}
+{"bloco": 26, "offset": 2991, "hex": "b1bcaddab0880d2b8a35884a", "original": "アシュレー言い訳後", "traducao": "After Ashley's Excuses"}
+{"bloco": 26, "offset": 3004, "hex": "88e98a368351b0c4654e", "original": "正面ゲートまで", "traducao": "To the Front Gate"}
+{"bloco": 26, "offset": 3015, "hex": "89028a374e8a3872", "original": "暗闇で走る", "traducao": "Run in the Dark"}
+{"bloco": 26, "offset": 3024, "hex": "8376db8375dab28355b0893f898a88148852", "original": "プロブレイザー自由行動", "traducao": "Proto Blazer Free Roam"}
+{"bloco": 26, "offset": 3043, "hex": "b1834bc4d7b0d1889d", "original": "アガトラーム前", "traducao": "Before Agartharam"}
+{"bloco": 26, "offset": 3053, "hex": "c3bdc4", "original": "テスト", "traducao": "Test"}
+{"bloco": 27, "offset": 7837, "hex": "834bb5c6d1798a3272", "original": "ガオニムを殺る", "traducao": "Kill Gaonim"}
+{"bloco": 27, "offset": 7847, "hex": "517a52693e512b", "original": "なんにもしない", "traducao": "Do nothing"}
+{"bloco": 29, "offset": 7604, "hex": "6b6872afbd", "original": "やめるッス", "traducao": "I'll pass"}
+{"bloco": 29, "offset": 7610, "hex": "6948", "original": "もち", "traducao": "Yes"}
+{"bloco": 29, "offset": 7613, "hex": "2d6781423e32698a328878884a55b28378ddc4654e8819486a2d", "original": "うむ。しかも演説後のイベントまで見ちゃう", "traducao": "Yep. And watch through the event after the speech"}
+{"bloco": 30, "offset": 2553, "hex": "8a328a33c4d7af8376889d", "original": "燭台トラップ前", "traducao": "Before Candle Trap"}
+{"bloco": 30, "offset": 2565, "hex": "bcb4d98357aa89f5", "original": "シエルジェ側", "traducao": "Sielje Side"}
+{"bloco": 30, "offset": 2574, "hex": "c4d7af837688928a34", "original": "トラップ部屋", "traducao": "Trap Room"}
+{"bloco": 31, "offset": 7389, "hex": "837bbd8a3288d3889d", "original": "ボス登場前", "traducao": "Before the Boss"}
+{"bloco": 31, "offset": 7399, "hex": "da836fb0881888198250", "original": "レバー発見１", "traducao": "Lever Found 1"}
+{"bloco": 31, "offset": 7410, "hex": "837bbd89663e46", "original": "ボス倒した", "traducao": "Boss Beaten"}
+{"bloco": 31, "offset": 7418, "hex": "d8ccdab8c0b08251", "original": "リフレクター２", "traducao": "Reflector 2"}
+{"bloco": 31, "offset": 7427, "hex": "88558a33", "original": "地球", "traducao": "Earth"}
+{"bloco": 32, "offset": 8040, "hex": "89658816", "original": "囚人", "traducao": "Prisoner"}
+{"bloco": 32, "offset": 8045, "hex": "8a328a33", "original": "処刑", "traducao": "Execution"}
+{"bloco": 32, "offset": 8050, "hex": "827388928a34", "original": "Ｔ部屋", "traducao": "T Room"}
+{"bloco": 32, "offset": 8057, "hex": "89e0", "original": "光", "traducao": "Light"}
+{"bloco": 32, "offset": 8069, "hex": "89593e837bbd", "original": "隠しボス", "traducao": "Hidden Boss"}
+{"bloco": 33, "offset": 6572, "hex": "5152694241", "original": "なにもせず", "traducao": "Do nothing"}
+{"bloco": 33, "offset": 6578, "hex": "d7834dad8a3288928a33", "original": "ラギュ夫部屋", "traducao": "Ragu's Room"}
+{"bloco": 33, "offset": 6589, "hex": "8370b2d9836fddb6b088928a33", "original": "パイルバンカー部屋", "traducao": "Pile Bunker Room"}
+{"bloco": 33, "offset": 6603, "hex": "b1834fb4d788928a33", "original": "アグエラ部屋", "traducao": "Aguera Room"}
+{"bloco": 34, "offset": 7239, "hex": "89518a01558a33", "original": "試練の壁", "traducao": "Wall of Trials"}
+{"bloco": 34, "offset": 7247, "hex": "d7bd837bbd", "original": "ラスボス", "traducao": "Last Boss"}
+{"bloco": 34, "offset": 7253, "hex": "c4d7af83768250", "original": "トラップ１", "traducao": "Trap 1"}
+{"bloco": 35, "offset": 3667, "hex": "837bbd4f88b18984889d", "original": "ボスと対決前", "traducao": "Before Boss Battle"}
+{"bloco": 35, "offset": 3678, "hex": "dcb08376", "original": "ワープ", "traducao": "Warp"}
+{"bloco": 35, "offset": 3683, "hex": "b1b08372dd834f4f881c881d", "original": "アービングと通信", "traducao": "Call with Irving"}
+{"bloco": 35, "offset": 3696, "hex": "836fd9b7bbbd891e891f", "original": "バルキサス破壊", "traducao": "Balkisas Destroyed"}
+{"bloco": 36, "offset": 7115, "hex": "c4b68351b089562b899e6872", "original": "トカゲー追い詰める", "traducao": "Corner Toka & Gee"}
+{"bloco": 36, "offset": 7142, "hex": "88ba890f89988a33b28378ddc4885d", "original": "時間制限イベント中", "traducao": "During Timed Event"}
+{"bloco": 37, "offset": 2226, "hex": "837bbd88bc", "original": "ボス戦", "traducao": "Boss Battle"}
+{"bloco": 37, "offset": 2232, "hex": "d8ccc4889d", "original": "リフト前", "traducao": "Before the Lift"}
+{"bloco": 37, "offset": 2238, "hex": "834bb08366a8b1dd884c8a2e", "original": "ガーディアン石版", "traducao": "Guardian Tablet"}
+{"bloco": 38, "offset": 7529, "hex": "837cd9837bd9afb8", "original": "ポルボルック", "traducao": "Polbolk"}
+{"bloco": 38, "offset": 7538, "hex": "da836fb0881888198250", "original": "レバー発見１", "traducao": "Lever Found 1"}
+{"bloco": 38, "offset": 7549, "hex": "8a328a333e891572", "original": "壁押し迫る", "traducao": "Walls Closing In"}
+{"bloco": 38, "offset": 7558, "hex": "da836fb0881888198251", "original": "レバー発見２", "traducao": "Lever Found 2"}
+{"bloco": 38, "offset": 7569, "hex": "c4b688328827", "original": "トカ救出", "traducao": "Rescue Toka"}
+{"bloco": 38, "offset": 7576, "hex": "8a3488ee558828", "original": "真実の口", "traducao": "Mouth of Truth"}
+{"bloco": 38, "offset": 7584, "hex": "8357acdd8376", "original": "ジャンプ", "traducao": "Jump"}
+{"bloco": 38, "offset": 7591, "hex": "8a3488ee55882888328827", "original": "真実の口救出", "traducao": "Mouth of Truth Rescue"}
+{"bloco": 38, "offset": 7612, "hex": "c4b688d48932", "original": "トカ合流", "traducao": "Toka Joins"}
+{"bloco": 38, "offset": 7619, "hex": "c4b68351836fc4d988a28837", "original": "トカゲバトル終了", "traducao": "Lizard Battle Over"}
+{"bloco": 39, "offset": 8345, "hex": "b58366afbb8a328a3389ba8a2f", "original": "オデッサ秘密会議", "traducao": "Odessa Secret Meeting"}
+{"bloco": 39, "offset": 8359, "hex": "b1ddc3c9b0d74f8394a8ddbdccaad9c4", "original": "アンテノーラとヴィンスフェルト", "traducao": "Antenora & Vinsfeld"}
+{"bloco": 39, "offset": 8376, "hex": "8394d7af8368558359d9", "original": "ヴラッドのズル", "traducao": "Brad Cheats"}
+{"bloco": 39, "offset": 8387, "hex": "d7bdb283788830894e", "original": "ラスイベ近道", "traducao": "Last Event Shortcut"}
+{"bloco": 39, "offset": 8397, "hex": "8394d7af8368894f3972", "original": "ヴラッド逃げる", "traducao": "Brad Flees"}
+{"bloco": 39, "offset": 8408, "hex": "b1ddc3c9b0d74f8394a8", "original": "アンテノーラとヴィ", "traducao": "Antenora & Vi"}
+{"bloco": 40, "offset": 7329, "hex": "b6b2b0c58a3288d3", "original": "カイーナ登場", "traducao": "Caina Appears"}
+{"bloco": 40, "offset": 7338, "hex": "3e4b3a2bb6c9dd", "original": "しつこいカノン", "traducao": "Persistent Kanon"}
+{"bloco": 40, "offset": 7346, "hex": "88888827", "original": "脱出", "traducao": "Escape"}
+{"bloco": 40, "offset": 7351, "hex": "c4d7af837688928a33dcb08376", "original": "トラップ部屋ワープ", "traducao": "Trap Room Warp"}
+{"bloco": 40, "offset": 7365, "hex": "c4d7af837688928a33dcb08376", "original": "トラップ部屋ワープ", "traducao": "Trap Room Warp"}
+{"bloco": 40, "offset": 7388, "hex": "b6c9dd8a3288d38250", "original": "カノン登場１", "traducao": "Kanon Appears 1"}
+{"bloco": 40, "offset": 7398, "hex": "b6c9dd8a3288d38251", "original": "カノン登場２", "traducao": "Kanon Appears 2"}
+{"bloco": 40, "offset": 7408, "hex": "b6c9dd8a3288d38252", "original": "カノン登場３", "traducao": "Kanon Appears 3"}
+{"bloco": 40, "offset": 7418, "hex": "8351b0d1b5b0836fb0", "original": "ゲームオーバー", "traducao": "Game Over"}
+{"bloco": 43, "offset": 4390, "hex": "8a338a348a35883c", "original": "洞窟到着", "traducao": "Reach the Cave"}
+{"bloco": 43, "offset": 4408, "hex": "b6c9dd8a3688d3", "original": "カノン登場", "traducao": "Kanon Appears"}
+{"bloco": 43, "offset": 4416, "hex": "8a338a348806487281498148", "original": "洞窟落ちる！？", "traducao": "Cave Collapsing?!"}
+{"bloco": 43, "offset": 4429, "hex": "8357ad8366afb68a3688d3", "original": "ジュデッカ登場", "traducao": "Judecca Appears"}
+{"bloco": 46, "offset": 7332, "hex": "885d837bbd88928a32", "original": "中ボス部屋", "traducao": "Midboss Room"}
+{"bloco": 46, "offset": 7342, "hex": "837bbd88928a325f", "original": "ボス部屋へ", "traducao": "To the Boss Room"}
+{"bloco": 46, "offset": 7351, "hex": "65286528364770512bc4d7af837688928a32", "original": "まぁまぁくだらないトラップ部屋", "traducao": "Fairly Silly Trap Room"}
+{"bloco": 46, "offset": 7370, "hex": "32517188358a3351c4d7af837688928a32", "original": "かなり無粋なトラップ部屋", "traducao": "Pretty Crude Trap Room"}
+{"bloco": 46, "offset": 7388, "hex": "cf83578148814951c4d7af837688928a32", "original": "マジ？！なトラップ部屋", "traducao": "\"Seriously?!\" Trap Room"}
+{"bloco": 47, "offset": 7464, "hex": "885d837bbd88928a32", "original": "中ボス部屋", "traducao": "Midboss Room"}
+{"bloco": 47, "offset": 7474, "hex": "837bbd88928a325f", "original": "ボス部屋へ", "traducao": "To the Boss Room"}
+{"bloco": 47, "offset": 7483, "hex": "835fbb835fbbc4d7af83768250", "original": "ダサダサトラップ１", "traducao": "Lame Trap 1"}
+{"bloco": 47, "offset": 7497, "hex": "835fbb835fbbc4d7af83768251", "original": "ダサダサトラップ２", "traducao": "Lame Trap 2"}
+{"bloco": 47, "offset": 7511, "hex": "835fbb835fbbc4d7af83768252", "original": "ダサダサトラップ３", "traducao": "Lame Trap 3"}
+{"bloco": 49, "offset": 10610, "hex": "88718375d9b08394a8ddbd", "original": "超ブルーヴィンス", "traducao": "Super Blue Vins"}
+{"bloco": 49, "offset": 10622, "hex": "8871c9d8c9d8b58366afbb", "original": "超ノリノリオデッサ", "traducao": "Super Pumped-Up Odessa"}
+{"bloco": 49, "offset": 10634, "hex": "896d8a3255b28378ddc47988194b4bbdc0b0c4", "original": "最初のイベントを見つつスタート", "traducao": "Start with First Event"}
+{"bloco": 49, "offset": 10654, "hex": "88968a33b28378ddc4", "original": "分裂イベント", "traducao": "Split Event"}
+{"bloco": 49, "offset": 10664, "hex": "881c896bbdc0b0c4", "original": "通常スタート", "traducao": "Normal Start"}
+{"bloco": 49, "offset": 10673, "hex": "664a4f69512b8816", "original": "みっともない人", "traducao": "Pathetic Person"}
+{"bloco": 51, "offset": 2932, "hex": "da836fb0bdb2afc188928a328149", "original": "レバースイッチ部屋！", "traducao": "Lever Switch Room!"}
+{"bloco": 51, "offset": 2947, "hex": "8a33bdb2afc188928a32", "original": "床スイッチ部屋", "traducao": "Floor Switch Room"}
+{"bloco": 51, "offset": 2958, "hex": "88588831b1b2c3d1c4d7af8376", "original": "重要アイテムトラップ", "traducao": "Key Item Trap"}
+{"bloco": 51, "offset": 2972, "hex": "88588831b1b2c3d1c4d7af8376", "original": "重要アイテムトラップ", "traducao": "Key Item Trap"}
+{"bloco": 51, "offset": 2986, "hex": "88588831b1b2c3d1c4d7af8376", "original": "重要アイテムトラップ", "traducao": "Key Item Trap"}
+{"bloco": 51, "offset": 3000, "hex": "881c881db28378ddc4", "original": "通信イベント", "traducao": "Call Event"}
+{"bloco": 53, "offset": 4641, "hex": "cfd8c5338149", "original": "マリナが！", "traducao": "Marina!"}
+{"bloco": 53, "offset": 4648, "hex": "8273824f825488a488b8884a", "original": "Ｔ０５帰還後", "traducao": "After T05 Return"}
+{"bloco": 53, "offset": 4661, "hex": "894c88528a32", "original": "移動床", "traducao": "Moving Floor"}
+{"bloco": 53, "offset": 4668, "hex": "d7bdc488928a33", "original": "ラスト部屋", "traducao": "Last Room"}
+{"bloco": 53, "offset": 4676, "hex": "8822348a3471", "original": "置き去り", "traducao": "Left Behind"}
+{"bloco": 53, "offset": 4703, "hex": "c4d7af837688928a33", "original": "トラップ部屋", "traducao": "Trap Room"}
+{"bloco": 54, "offset": 2444, "hex": "836fc4d988a28837884a", "original": "バトル終了後", "traducao": "After the Battle"}
+{"bloco": 54, "offset": 2455, "hex": "c4d7af837688928a32", "original": "トラップ部屋", "traducao": "Trap Room"}
+{"bloco": 55, "offset": 4555, "hex": "cfd8c58a32", "original": "マリナ編", "traducao": "Marina Chapter"}
+{"bloco": 55, "offset": 4561, "hex": "8372d88a32", "original": "ビリ編", "traducao": "Billy Chapter"}
+{"bloco": 55, "offset": 4567, "hex": "badaafc48a32", "original": "コレット編", "traducao": "Colette Chapter"}
+{"bloco": 56, "offset": 8320, "hex": "885d837bbd88928a32", "original": "中ボス部屋", "traducao": "Midboss Room"}
+{"bloco": 56, "offset": 8330, "hex": "896d884a5588928a32", "original": "最後の部屋", "traducao": "Final Room"}
+{"bloco": 56, "offset": 8340, "hex": "b48394a7d38368b7327088d74a4d34464f3a74", "original": "エヴァモドキから戻ってきたところ", "traducao": "Back from the Fake Eva"}
+{"bloco": 57, "offset": 3861, "hex": "8a358a368a32881888928a34", "original": "木箱爆発部屋", "traducao": "Exploding Crate Room"}
+{"bloco": 57, "offset": 3874, "hex": "b1b0bdbcaab2b6b088928a34", "original": "アースシェイカー部屋", "traducao": "Earth Shaker Room"}
+{"bloco": 57, "offset": 3887, "hex": "b1b0bdbcaab2b6b088928a34", "original": "アースシェイカー部屋", "traducao": "Earth Shaker Room"}
+{"bloco": 57, "offset": 3900, "hex": "8375d7ddba88928a34", "original": "ブランコ部屋", "traducao": "Swing Room"}
+{"bloco": 57, "offset": 3910, "hex": "884c8a31798a3772", "original": "石碑を[8a37]る", "traducao": "Kick the Stone Tablet"}
+{"bloco": 57, "offset": 3928, "hex": "885d837bbd", "original": "中ボス", "traducao": "Midboss"}
+{"bloco": 57, "offset": 3934, "hex": "8a385588518a39889d8a3a", "original": "涙の欠片前編", "traducao": "Shard of Tears, Part 1"}
+{"bloco": 57, "offset": 3946, "hex": "8a385588518a39884a8a3a", "original": "涙の欠片後編", "traducao": "Shard of Tears, Part 2"}
+{"bloco": 58, "offset": 8688, "hex": "885d837bbd88928a32", "original": "中ボス部屋", "traducao": "Midboss Room"}
+{"bloco": 58, "offset": 8698, "hex": "896d884a5588928a32", "original": "最後の部屋", "traducao": "Final Room"}
+{"bloco": 58, "offset": 8708, "hex": "b48394a78a33884a", "original": "エヴァ劇後", "traducao": "After the Eva Skit"}
+{"bloco": 59, "offset": 9679, "hex": "885d837bbd654e", "original": "中ボスまで", "traducao": "To the Midboss"}
+{"bloco": 59, "offset": 9687, "hex": "d7bd88928a32", "original": "ラス部屋", "traducao": "Last Room"}
+{"bloco": 61, "offset": 5657, "hex": "cca7b0bdc4b28378ddc488194b4b", "original": "ファーストイベント見つつ", "traducao": "With First Event"}
+{"bloco": 61, "offset": 5672, "hex": "b8b283598a32881652892f34653e46", "original": "クイズ百人に聞きました", "traducao": "Quiz: We Asked 100 People"}
+{"bloco": 61, "offset": 5688, "hex": "8899899a8a33898eb3d9c4d7b8b28359", "original": "大陸横断ウルトラクイズ", "traducao": "Transcontinental Ultra Quiz"}
+{"bloco": 61, "offset": 5705, "hex": "8375d9ba834d8368dd", "original": "ブルコギドン", "traducao": "Bulgogidon"}
+{"bloco": 61, "offset": 5715, "hex": "8a34889e48558a35", "original": "旅立ちの朝", "traducao": "Morning of Departure"}
+{"bloco": 62, "offset": 7133, "hex": "8a328a3388f5b28378ddc43270", "original": "初期化イベントから", "traducao": "From the Init Event"}
+{"bloco": 62, "offset": 7147, "hex": "82618370b0c45f", "original": "Ｂパートへ", "traducao": "To Part B"}
+{"bloco": 62, "offset": 7155, "hex": "82628370b0c45f", "original": "Ｃパートへ", "traducao": "To Part C"}
+{"bloco": 62, "offset": 7163, "hex": "82638370b0c45f", "original": "Ｄパートへ", "traducao": "To Part D"}
+{"bloco": 63, "offset": 7593, "hex": "88cc88cd", "original": "迎撃", "traducao": "Intercept"}
+{"bloco": 63, "offset": 7598, "hex": "88b1b1d9cca7b4d988bc884a", "original": "対アルファエル戦後", "traducao": "After Alphael"}
+{"bloco": 63, "offset": 7611, "hex": "cca7d9834bb2b1bbd0afc4", "original": "ファルガイアサミット", "traducao": "Filgaia Summit"}
+{"bloco": 65, "offset": 5765, "hex": "8806488a32", "original": "落ち床", "traducao": "Falling Floor"}
+{"bloco": 65, "offset": 5771, "hex": "8370c8d98a333e", "original": "パネル押し", "traducao": "Panel Push"}
+{"bloco": 65, "offset": 5779, "hex": "8a348a358a328250", "original": "爆弾床１", "traducao": "Bomb Floor 1"}
+{"bloco": 65, "offset": 5788, "hex": "8a348a358a328251", "original": "爆弾床２", "traducao": "Bomb Floor 2"}
+{"bloco": 65, "offset": 5797, "hex": "8a36884c8375dbafb88250", "original": "磁石ブロック１", "traducao": "Magnet Block 1"}
+{"bloco": 65, "offset": 5809, "hex": "8a36884c8375dbafb88251", "original": "磁石ブロック２", "traducao": "Magnet Block 2"}
+{"bloco": 65, "offset": 5821, "hex": "889d5588928a374f88b93f88cb8822", "original": "前の部屋と同じ配置", "traducao": "Same Layout as Last Room"}
+{"bloco": 65, "offset": 5837, "hex": "b4ddb6b3ddc48a388250", "original": "エンカウント壁１", "traducao": "Encounter Wall 1"}
+{"bloco": 65, "offset": 5848, "hex": "b4ddb6b3ddc48a388251", "original": "エンカウント壁２", "traducao": "Encounter Wall 2"}
+{"bloco": 65, "offset": 5859, "hex": "b4ddb6b3ddc48a388252", "original": "エンカウント壁３", "traducao": "Encounter Wall 3"}
+{"bloco": 65, "offset": 5870, "hex": "b4ddb6b3ddc48a388253", "original": "エンカウント壁４", "traducao": "Encounter Wall 4"}
+{"bloco": 65, "offset": 5881, "hex": "b4ddb6b3ddc48a388254", "original": "エンカウント壁５", "traducao": "Encounter Wall 5"}
+{"bloco": 65, "offset": 5892, "hex": "b4ddb6b3ddc48a388255", "original": "エンカウント壁６", "traducao": "Encounter Wall 6"}
+{"bloco": 65, "offset": 5903, "hex": "885d837bbd", "original": "中ボス", "traducao": "Midboss"}
+{"bloco": 65, "offset": 5909, "hex": "8899837bbd", "original": "大ボス", "traducao": "Big Boss"}
+{"bloco": 66, "offset": 9948, "hex": "beb08375837cb2ddc455297288928a325f", "original": "セーブポイントのある部屋へ", "traducao": "To the Save Point Room"}
+{"bloco": 66, "offset": 9966, "hex": "8896881b837cb2ddc45f", "original": "分離ポイントへ", "traducao": "To the Split Point"}
+{"bloco": 66, "offset": 9977, "hex": "8a334f5588bc2b", "original": "根との戦い", "traducao": "Battle with the Roots"}
+{"bloco": 66, "offset": 9985, "hex": "896d88a2d9b0c4", "original": "最終ルート", "traducao": "Final Route"}
+{"bloco": 66, "offset": 9993, "hex": "7430505d732b3d28", "original": "ろぉどぶれいざぁ", "traducao": "Lord Blazer"}
+{"bloco": 66, "offset": 10002, "hex": "88928a3288d5888f", "original": "部屋指定", "traducao": "Pick a Room"}
+{"bloco": 66, "offset": 13716, "hex": "2b2b2f", "original": "いいえ", "traducao": "No"}
+{"bloco": 66, "offset": 13720, "hex": "562b", "original": "はい", "traducao": "Yes"}
+{"bloco": 74, "offset": 824, "hex": "b6c08370d9c4", "original": "カタパルト", "traducao": "Catapult"}
+{"bloco": 74, "offset": 831, "hex": "b1ddb6b0", "original": "アンカー", "traducao": "Anchor"}
+{"bloco": 74, "offset": 836, "hex": "dbdd836fd98366a8b18a3272", "original": "ロンバルディア語る", "traducao": "Lombardia Speaks"}
+{"bloco": 74, "offset": 849, "hex": "8818892b", "original": "発進", "traducao": "Launch"}
+{"bloco": 86, "offset": 5514, "hex": "825788928a32", "original": "８部屋", "traducao": "8 Rooms"}
+{"bloco": 86, "offset": 5521, "hex": "c3bdc4", "original": "テスト", "traducao": "Test"}
+{"bloco": 88, "offset": 4697, "hex": "8356815b83938250", "original": "シーン１", "traducao": "Scene 1"}
+{"bloco": 88, "offset": 4706, "hex": "8356815b83938251", "original": "シーン２", "traducao": "Scene 2"}
+{"bloco": 88, "offset": 4715, "hex": "8356815b83938252", "original": "シーン３", "traducao": "Scene 3"}
+{"bloco": 88, "offset": 4724, "hex": "8356815b83938253", "original": "シーン４", "traducao": "Scene 4"}
+{"bloco": 88, "offset": 4733, "hex": "8356815b83938254", "original": "シーン５", "traducao": "Scene 5"}
+{"bloco": 88, "offset": 4742, "hex": "8356815b83938255", "original": "シーン６", "traducao": "Scene 6"}
+{"bloco": 88, "offset": 4751, "hex": "8356815b83938256", "original": "シーン７", "traducao": "Scene 7"}
+{"bloco": 88, "offset": 4760, "hex": "8356815b83938257", "original": "シーン８", "traducao": "Scene 8"}
+{"bloco": 88, "offset": 4769, "hex": "8356815b83938258", "original": "シーン９", "traducao": "Scene 9"}
+{"bloco": 89, "offset": 4445, "hex": "d8c9dab68a32", "original": "リノレカ編", "traducao": "Lilka Chapter"}
+{"bloco": 89, "offset": 4452, "hex": "8392a8d18a32", "original": "ヲィム編", "traducao": "Tim Chapter"}
+{"bloco": 89, "offset": 4459, "hex": "b6c9bf8a32", "original": "カノソ編", "traducao": "Kanon Chapter"}
+{"bloco": 89, "offset": 4465, "hex": "b1d8cf8378d98a32", "original": "アリマベル編", "traducao": "Marivel Chapter"}
+{"bloco": 89, "offset": 4474, "hex": "b1c2addab08a32", "original": "アツュレー編", "traducao": "Ashley Chapter"}
+{"bloco": 92, "offset": 4469, "hex": "834bb08366a8b1dd8375dab083684f8a32889e4879881972", "original": "ガーディアンブレードと旅立ちを見る", "traducao": "See Guardian Blade & Departure"}
+{"bloco": 92, "offset": 4494, "hex": "d9bcb483684f89ba2d79881972", "original": "ルシエドと会うを見る", "traducao": "See Meeting Lucied"}
+{"bloco": 92, "offset": 4508, "hex": "cca7d9834bb2b15f88d77279881972", "original": "ファルガイアへ戻るを見る", "traducao": "See Return to Filgaia"}
+{"bloco": 117, "offset": 3046, "hex": "826382528254b8d8b1", "original": "Ｄ３５クリア", "traducao": "D35 Clear"}
+{"bloco": 117, "offset": 3056, "hex": "826382528255b8d8b1", "original": "Ｄ３６クリア", "traducao": "D36 Clear"}
+{"bloco": 117, "offset": 3066, "hex": "826382528256b8d8b1", "original": "Ｄ３７クリア", "traducao": "D37 Clear"}
+{"bloco": 118, "offset": 2983, "hex": "d0dac6b1d183708359d95f", "original": "ミレニアムパズルへ", "traducao": "To the Millennium Puzzle"}

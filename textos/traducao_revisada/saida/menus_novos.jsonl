@@ -24,7 +24,7 @@
 {"bloco": 6, "offset": 34958, "hex": "88f988eb8b9682608271826c827289768969", "original": "第一期ＡＲＭＳ結成", "traducao": "First ARMS Formed"}
 {"bloco": 6, "offset": 34977, "hex": "8a548a55880f881089ba8a2f", "original": "国境問題会議", "traducao": "Border Issue Meeting"}
 {"bloco": 6, "offset": 34990, "hex": "d7b28375d8ccdab8c0b08811885288d58bac", "original": "ライブリフレクター起動指令", "traducao": "Live Reflector Launch Order"}
-{"bloco": 6, "offset": 35009, "hex": "8351b0328148ced9bdc4328148", "original": "ゲーか？ホルストか？", "traducao": "Gee? Or Holst?"}
+{"bloco": 6, "offset": 35009, "hex": "8351b0328148ced9bdc4328148", "original": "ゲーか？ホルストか？", "traducao": "Ard? Or Holst?"}
 {"bloco": 7, "offset": 9642, "hex": "81963b8a2c88532b46473865427a", "original": "＊ご利用いただけません", "traducao": "* Not available."}
 {"bloco": 7, "offset": 30399, "hex": "c9b0cfd9bdc0b0c4", "original": "ノーマルスタート", "traducao": "Normal Start"}
 {"bloco": 7, "offset": 30408, "hex": "b4cfd3b0c0b088118852897a8824", "original": "エマモーター起動準備", "traducao": "Emma Motor Startup Prep"}
@@ -134,7 +134,7 @@
 {"bloco": 35, "offset": 3678, "hex": "dcb08376", "original": "ワープ", "traducao": "Warp"}
 {"bloco": 35, "offset": 3683, "hex": "b1b08372dd834f4f881c881d", "original": "アービングと通信", "traducao": "Call with Irving"}
 {"bloco": 35, "offset": 3696, "hex": "836fd9b7bbbd891e891f", "original": "バルキサス破壊", "traducao": "Balkisas Destroyed"}
-{"bloco": 36, "offset": 7115, "hex": "c4b68351b089562b899e6872", "original": "トカゲー追い詰める", "traducao": "Corner Toka & Gee"}
+{"bloco": 36, "offset": 7115, "hex": "c4b68351b089562b899e6872", "original": "トカゲー追い詰める", "traducao": "Corner Liz & Ard"}
 {"bloco": 36, "offset": 7142, "hex": "88ba890f89988a33b28378ddc4885d", "original": "時間制限イベント中", "traducao": "During Timed Event"}
 {"bloco": 37, "offset": 2226, "hex": "837bbd88bc", "original": "ボス戦", "traducao": "Boss Battle"}
 {"bloco": 37, "offset": 2232, "hex": "d8ccc4889d", "original": "リフト前", "traducao": "Before the Lift"}
@@ -143,11 +143,11 @@
 {"bloco": 38, "offset": 7538, "hex": "da836fb0881888198250", "original": "レバー発見１", "traducao": "Lever Found 1"}
 {"bloco": 38, "offset": 7549, "hex": "8a328a333e891572", "original": "壁押し迫る", "traducao": "Walls Closing In"}
 {"bloco": 38, "offset": 7558, "hex": "da836fb0881888198251", "original": "レバー発見２", "traducao": "Lever Found 2"}
-{"bloco": 38, "offset": 7569, "hex": "c4b688328827", "original": "トカ救出", "traducao": "Rescue Toka"}
+{"bloco": 38, "offset": 7569, "hex": "c4b688328827", "original": "トカ救出", "traducao": "Rescue Liz"}
 {"bloco": 38, "offset": 7576, "hex": "8a3488ee558828", "original": "真実の口", "traducao": "Mouth of Truth"}
 {"bloco": 38, "offset": 7584, "hex": "8357acdd8376", "original": "ジャンプ", "traducao": "Jump"}
 {"bloco": 38, "offset": 7591, "hex": "8a3488ee55882888328827", "original": "真実の口救出", "traducao": "Mouth of Truth Rescue"}
-{"bloco": 38, "offset": 7612, "hex": "c4b688d48932", "original": "トカ合流", "traducao": "Toka Joins"}
+{"bloco": 38, "offset": 7612, "hex": "c4b688d48932", "original": "トカ合流", "traducao": "Liz Joins"}
 {"bloco": 38, "offset": 7619, "hex": "c4b68351836fc4d988a28837", "original": "トカゲバトル終了", "traducao": "Lizard Battle Over"}
 {"bloco": 39, "offset": 8345, "hex": "b58366afbb8a328a3389ba8a2f", "original": "オデッサ秘密会議", "traducao": "Odessa Secret Meeting"}
 {"bloco": 39, "offset": 8359, "hex": "b1ddc3c9b0d74f8394a8ddbdccaad9c4", "original": "アンテノーラとヴィンスフェルト", "traducao": "Antenora & Vinsfeld"}

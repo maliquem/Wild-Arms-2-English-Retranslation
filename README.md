@@ -23,8 +23,8 @@ Download the patches from the [**Releases**](https://github.com/maliquem/Wild-Ar
 
 | Disc | Original (JP Rev 1) | Patched (EN) |
 | :--- | :--- | :--- |
-| **Disc 1** | `524a462dcbc5052a370da3eab1ad34aea135cf97` | `ba9d27d6cd2ea44260028a392dcc714f153a690c` |
-| **Disc 2** | `54e22e8ced10b7a337b1a6adf775e234a6a753fe` | `9e3a09121006eb26faf7d28fefdfea9b31f426dd` |
+| **Disc 1** | `524a462dcbc5052a370da3eab1ad34aea135cf97` | `012cb6a52c67edd6ba50b90483fac1d930b255e6` |
+| **Disc 2** | `54e22e8ced10b7a337b1a6adf775e234a6a753fe` | `20b32b81fff7c2a5b1e3c8be27b46cbbaf0c3665` |
 
 ## What's Included in This Repository
 

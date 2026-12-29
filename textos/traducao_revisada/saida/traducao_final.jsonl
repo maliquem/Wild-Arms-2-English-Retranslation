@@ -64,7 +64,7 @@
 {"id": "b000.0546C", "traducao": "{PERS:1}\nSylvaland, the land of forests...\nIts royal castle's in the forest, too."}
 {"id": "b000.054A6", "traducao": "{PERS:2}\nYikes, this is bad, this is bad!\nI've gotta hurry!{CAIXA}But which way's Sylvaland Castle again?\nAll I can see from here\nis trees..."}
 {"id": "b000.055AC", "traducao": "* Beware of Monster Island!!"}
-{"id": "b000.05653", "traducao": "* One day, yours truly drops his wallet\nor whatnot! Will a sweet young lady find\nit? I pray so, or I don't, or whatnot!"}
+{"id": "b000.05653", "traducao": "* Say yours truly drops his wallet, or\nwhatnot! I pray a sweet young lady finds\nit... or maybe I don't, or whatnot!"}
 {"id": "b001.019D8", "traducao": "Enter the mysterious girl's name."}
 {"id": "b001.01BC5", "traducao": "Normal Start\nLilka Appears\nDone{LISTA:3}"}
 {"id": "b001.01C06", "traducao": "Which one?\nFrom the village meeting\nFrom the family meeting{LISTA:2}"}
@@ -1726,7 +1726,7 @@
 {"id": "b006.0D95A", "traducao": "{PERS:2}\nThank you!\nHis room, right?"}
 {"id": "b006.0D9A2", "traducao": "Calm Woman\nYou still haven't found him?{CAIXA}{NPC:0}'s quarters are on 3F.\nGet off the elevator, and it's\nat the end of the hall on the left."}
 {"id": "b007.04582", "traducao": "The light blasts from the angel weapons\nover-purified most of Slayheim's land,\nand the earth there has died.{CAIXA}These days it's buried under salt, and\nI hear there's nothing left there...{CAIXA}But if you're still set on going, your\nbest bet is to stop over in the town\nof Quartly on the way.{CAIXA}Quartly is a town in the sea of sand,\nup the Rikikis River, which flows into\nthe {COR:1}southwest of the inland sea{COR:0}."}
-{"id": "b007.0776B", "traducao": "* Pick one, or whatnot{ESCOLHA:7}"}
+{"id": "b007.0776B", "traducao": "* Choose, or whatnot{ESCOLHA:7}"}
 {"id": "b007.07E12", "traducao": "{NPC:0}\nGood work collecting the Agueraite Ore\nand Germatron Ore.{CAIXA}It may only be for a short while,\nbut get some rest."}
 {"id": "b007.07E70", "traducao": "{NPC:0}\nThe intruders are Odessa, no question.{CAIXA}I do not care if the Valeria Chateau\nbecomes their tombstone.\nStop them, whatever it takes!"}
 {"id": "b007.07EF3", "traducao": "{PERS:1}\nResting up for the next mission\nis part of the mission, too."}
@@ -5056,7 +5056,7 @@
 {"id": "b035.0588A", "traducao": "{PERS:1}\nThe cockpit's not this way.{CAIXA}On this type of airship, the cockpit\nis, if I recall..."}
 {"id": "b035.058D1", "traducao": "{PERS:2}\nIt's not this waaay!{CAIXA}We already went up ahead, didn't we?\nWe gotta look somewhere else!"}
 {"id": "b035.0591C", "traducao": "{PERS:3}\nThere wasn't anything like a\ncockpit on this floor, though..."}
-{"id": "b036.01BC0", "traducao": "Toka-Gee Event"}
+{"id": "b036.01BC0", "traducao": "Liz & Ard Event"}
 {"id": "b036.02040", "traducao": "{PERS:0}\n...!\nThe bridge is up...{CAIXA}So we'll have to operate\nthe control panel again."}
 {"id": "b036.02090", "traducao": "{PERS:1}\nTch!\nWe took too long...{CAIXA}No choice.\nWe'll have to head back to the\ncontrol panel and reset it."}
 {"id": "b036.020E6", "traducao": "{PERS:2}\nWhaaat?!\nC'mon!{CAIXA}Why is the bridge up?!\nWe have to go all the way back\nto the control panel again?"}
@@ -5069,35 +5069,35 @@
 {"id": "b036.0240D", "traducao": "{PERS:1}\nWe don't have time\nto waste in a place like this.{CAIXA}Let's move!"}
 {"id": "b036.0244C", "traducao": "{PERS:2}\nNo need to go back now, right?\nAnyway, gotta hurry across the bridge!"}
 {"id": "b036.02490", "traducao": "{PERS:3}\nWe're almost there,\nso let's hurry on."}
-{"id": "b036.02605", "traducao": "Toka\nWe've been waiting for you,\nmy dear fellows..."}
-{"id": "b036.02621", "traducao": "Gee\nGek-geee!"}
-{"id": "b036.026E5", "traducao": "{PERS:0}\nYou again?!\nDon't you ever learn?!"}
-{"id": "b036.02709", "traducao": "Toka\nHeh heh heh, indeed...{CAIXA}Famed far and wide across the land,\nthe secret weapon of magic terrorists\nOdessa: Toka and Gee, that's us!{CAIXA}We are not suspicious in the least."}
-{"id": "b036.0277E", "traducao": "{PERS:0}\n\"Secret weapon\"? Don't you mean\n\"loose cannon\"...?"}
-{"id": "b036.027D0", "traducao": "Toka\nWhat's that?\nIs that a compliment, or whatnot?{CAIXA}I suppose we simply can't hide it,\nthat sweet and dangerous aura\nthat always follows us, or whatnot!"}
-{"id": "b036.02829", "traducao": "Gee\nGe-geeee..."}
-{"id": "b036.0283C", "traducao": "{PERS:0}\n—So, what do you want this time?"}
-{"id": "b036.02892", "traducao": "Toka\nIsn't it obvious?!{CAIXA}My brains!\nGee's brawn!\nAnd on top of that, my dashing looks!{CAIXA}We, first-rate from every angle,\nshall give you Filgaia's second-raters\nyour final rites like never before!{10}"}
-{"id": "b036.0295A", "traducao": "You won't get off with just a burn, pal!"}
+{"id": "b036.02605", "traducao": "Liz\nWe've been expecting you,\nmy dear fellows..."}
+{"id": "b036.02621", "traducao": "Ard\nGek-geee!"}
+{"id": "b036.026E5", "traducao": "{PERS:0}\nYou two again?!\nDon't you ever quit?!"}
+{"id": "b036.02709", "traducao": "Liz\nHeh heh heh, quite so...{CAIXA}Famed far and wide across the land,\nmagic terrorists Odessa's secret weapon:\nLiz and Ard, at your service!{CAIXA}We are not suspicious in the least."}
+{"id": "b036.0277E", "traducao": "{PERS:0}\n\"Secret weapon\"? Pretty sure you mean\n\"loose cannon\"..."}
+{"id": "b036.027D0", "traducao": "Liz\nWell, well!\nWas that a compliment, or whatnot?{CAIXA}Try as we might, we simply can't hide\nthat sweet scent of danger clinging\nto our every move, or whatnot!"}
+{"id": "b036.02829", "traducao": "Ard\nGe-geeee..."}
+{"id": "b036.0283C", "traducao": "{PERS:0}\nSo what do you want this time?"}
+{"id": "b036.02892", "traducao": "Liz\nNeed you even ask?!{CAIXA}My brilliant brains!\nArd's raw brawn!\nTopped off with my devastating looks!{CAIXA}First-rate from every angle, we're here\nto read you Filgaia second-raters\nyour final rites in style!{10}"}
+{"id": "b036.0295A", "traducao": "Play with us and you'll get worse\nthan burned!"}
 {"id": "b036.02978", "traducao": "{PERS:0}\nWe can't back down\nhere either!{CAIXA}If you stand in our way,\nwe'll break right through you!\nHere we go!!"}
-{"id": "b036.02B23", "traducao": "Toka\nThis is unacceptaaable!"}
-{"id": "b036.02B51", "traducao": "Gee\nGek-ge-geee!"}
-{"id": "b036.02B69", "traducao": "Toka\nWe've punched each other till our noses\nbled, yet no \"friendship\" has bloomed?!{CAIXA}Is my formula missing something\nimportant, or whatnot?\nMaybe... a rhyme?"}
+{"id": "b036.02B23", "traducao": "Liz\nI refuse to accept thiiis!"}
+{"id": "b036.02B51", "traducao": "Ard\nGek-ge-geee!"}
+{"id": "b036.02B69", "traducao": "Liz\nWe've traded blows till our noses bled,\nyet no manly \"friendship\" has bloomed?!{CAIXA}Is my equation missing some vital\nfactor, or whatnot?\nWait... a seasonal haiku word?!"}
 {"id": "b036.02BE1", "traducao": "{PERS:0}\nYou're getting out of our way.\nWe don't have time to play around!"}
-{"id": "b036.02C11", "traducao": "Toka\nHeh heh heh...\nAfter all, we're mere throwaway pawns..."}
-{"id": "b036.02C8E", "traducao": "Gee\nGek-gek-ge-ge-ge,\nge-ge-gek-gek-ge, geee-gek!"}
-{"id": "b036.02CB5", "traducao": "Toka\nPardon, pardon...\nThat last bit doesn't count.{10}"}
+{"id": "b036.02C11", "traducao": "Liz\nHeh heh heh...\nWe're mere expendable pawns, after all..."}
+{"id": "b036.02C8E", "traducao": "Ard\nGek-gek-ge-ge-ge,\nge-ge-gek-gek-ge, geee-gek!"}
+{"id": "b036.02CB5", "traducao": "Liz\nAhem—pardon, pardon...\nStrike that. Doesn't count!{10}"}
 {"id": "b036.02CDF", "traducao": "...{PAUSA:30}...{PAUSA:30}...{PAUSA:30}...{10}"}
-{"id": "b036.02D24", "traducao": "Not bad, young'un...\nTime to unveil the ace I meant to save—\nthe No. 1 hit since its debut!{CAIXA}No charge till you've seen\nthe show, or whatnot!"}
-{"id": "b036.02F88", "traducao": "Toka\nTh-this is too much to bear!{CAIXA}Even our jaw-dropping legion of\nregenerated, remodeled monsters (?)\ngot crushed like babies in an armlock!{10}"}
-{"id": "b036.02FF5", "traducao": "So was that it?\nThe \"regenerating and remodeling\"\nwas a bad idea, or whatnot?{CAIXA}Curses... If only we had Bulgogidon,\nthe monster that'd wow everyone...\nIf only Bulgogidon were finished...{CAIXA}Then we'd never lose to some small-fry\nwe only just met—not by so much\nas a single stray hair!{CAIXA}I'm so mad I'm shaking!"}
-{"id": "b036.030C7", "traducao": "Gee\nGek-geee!!"}
-{"id": "b036.030E8", "traducao": "Toka\nBut our rise-to-glory legend\nhas only just begun, or whatnot...{CAIXA}Today's scientific know-how is sure\nto lead us to the Promised Land!{CAIXA}We craned our necks so long\nwaiting for that day\nthat we ended up like this..."}
-{"id": "b036.03184", "traducao": "{PERS:0}\nR-really...?"}
-{"id": "b036.031B6", "traducao": "Toka\nYou an idiot or what?!\n{F053}As if that could ever happen!{CAIXA}We've had this proud form since birth—\nwhat you'd commonly call\nour \"birthday suit,\" or whatnot!{CAIXA}—Either way,\nwe've succeeded in stalling you\nmore splendidly than ever before!{CAIXA}Thank you for listening—I'm touched!"}
+{"id": "b036.02D24", "traducao": "Not half bad, kids... Now you force me\nto unveil the trump card I wanted to\nsave—a smash No. 1 hit since debut!{CAIXA}No charge till you've seen the show,\nor whatnot!"}
+{"id": "b036.02F88", "traducao": "Liz\nTh-the sheer indignityyy!{CAIXA}Even our jaw-dropping, revived-and-\nremodeled Monster Corps (?) tapped out\nlike babies in an armlock!{10}"}
+{"id": "b036.02FF5", "traducao": "Was that the jinx?\nWas \"revived and remodeled\" tempting\nfate, or whatnot?{CAIXA}Curses... If only we had Bulgogidon—\nthe showstopper Bulgogidon—finished\nand ready to roll...{CAIXA}We'd never trail a pack of two-bit\nupstarts we barely met—not by so much\nas a single stray hair!{CAIXA}I'm trembling with fury here!"}
+{"id": "b036.030C7", "traducao": "Ard\nGek-geee!!"}
+{"id": "b036.030E8", "traducao": "Liz\nYet our rags-to-glory legend has only\njust begun, or whatnot...{CAIXA}Today's scientific know-how is bound\nto lead us to the Promised Land!{CAIXA}We craned our necks so hard awaiting\nthat day, we warped right into\nthese forms..."}
+{"id": "b036.03184", "traducao": "{PERS:0}\nW-wait, seriously...?"}
+{"id": "b036.031B6", "traducao": "Liz\nWhat are you, dense?!\n{F053}As if THAT could ever happen!{CAIXA}We've worn this proud form since birth—\nour \"birthday suit,\" as the common\nfolk call it, or whatnot!{CAIXA}Either way, we've stalled you lot\nmore brilliantly than anyone in\nrecorded history!{CAIXA}Thank you, you've been a lovely crowd!"}
 {"id": "b036.03275", "traducao": "{PERS:0}\nWe fell for it!"}
-{"id": "b036.03288", "traducao": "Toka\nAh, what a supremely cunning ploy!{CAIXA}After such a lavish display of\nyours truly's dazzling generalship,\nVinny must be tickled pink, no?{CAIXA}Like the mirage of youth, yours truly\ncan never be caught, no matter how far\nyou chase, or whatnot!{CAIXA}As a final memory of your teens,\nsear our departing forms into\nthose big, round, useless eyes of yours!{CAIXA}Adieu...!"}
-{"id": "b036.033E3", "traducao": "{PERS:2}\nTalk about a lizard ditching its tail\nto save itself..."}
+{"id": "b036.03288", "traducao": "Liz\nAh, what a devilishly cunning ploy!{CAIXA}After yours truly's lavish display\nof master generalship, Vinny must be\ntickled pink, wouldn't you say?{CAIXA}Like the mirage of youth, yours truly\ncan never be caught, chase as you may,\nor whatnot!{CAIXA}As a final keepsake of your teen years,\nburn our gallant silhouettes into\nthose big, vacant eyes of yours!{CAIXA}Adieu...!"}
+{"id": "b036.033E3", "traducao": "{PERS:2}\nTalk about a lizard ditching its tail\nand bolting..."}
 {"id": "b036.03406", "traducao": "{PERS:0}\nNgh!{10}"}
 {"id": "b036.03425", "traducao": "Forget them! Our priority\nis chasing down the main Odessa force!"}
 {"id": "b036.03810", "traducao": "* It seems a trap has been set\nthat closes the shutters."}
@@ -5108,25 +5108,25 @@
 {"id": "b036.03CFD", "traducao": "* The Gate Bridge is currently open.\nTo close it, use the control panel\non the east side."}
 {"id": "b036.03E66", "traducao": "{PERS:0}\nWhat's this tremor?!"}
 {"id": "b036.03E7F", "traducao": "{PERS:2}\nOkay, that's not good!"}
-{"id": "b036.03F45", "traducao": "Toka\nWoo-hoooo!!\nLovely explosion! Daring and dashing!"}
-{"id": "b036.03F89", "traducao": "Toka\nNo one crosses past here, no matter\nhow bad they want to—or whatnot!{CAIXA}Pure genius!\nAnd yours truly is soooo cool!{CAIXA}Once the gate is raised,\nthe day is ours—or whatnot!"}
+{"id": "b036.03F45", "traducao": "Liz\nWoo-hoooo!!\nDainty dynamite! Bold and fabulous!"}
+{"id": "b036.03F89", "traducao": "Liz\nNow nobody crosses past here, no matter\nhow badly they ache to, or whatnot!{CAIXA}Oh, this terrifying intellect!\nAnd yours truly looks soooo cool!{CAIXA}With the bridge raised high,\nvictory is ours, or whatnot!"}
 {"id": "b036.0419D", "traducao": "{PERS:0}\nThe bridge ahead is raised?!\nThis has to be their doing!"}
 {"id": "b036.04212", "traducao": "{PERS:1}\nThen we just lower it.\nLeave it to me."}
-{"id": "b036.04413", "traducao": "Toka\nWha? Wha-wha-wha-whaaat?!\nOur brilliant plan, down the drain!"}
-{"id": "b036.04440", "traducao": "Gee\nGeeeee..."}
-{"id": "b036.04455", "traducao": "Toka\nWhat a nuisance! Shall I raise it again,\nor whatnot?!"}
-{"id": "b036.04480", "traducao": "Toka\nUh-oh-oh-oh...\nWhat on earth is this, or whatnot?"}
+{"id": "b036.04413", "traducao": "Liz\nBuh? Buh-buh-buh-whaaat?!\nOur master plan—all washed up!"}
+{"id": "b036.04440", "traducao": "Ard\nGeeeee..."}
+{"id": "b036.04455", "traducao": "Liz\nHow irritating! Fine—I'll just raise it\nall over again, or whatnot?!"}
+{"id": "b036.04480", "traducao": "Liz\nUh-oh, uh-oh...\nWhat's gotten into it, or whatnot?"}
 {"id": "b036.044A5", "traducao": "* Insufficient energy.\nA 5-minute charge time is required\nbefore the bridge can open."}
-{"id": "b036.044E1", "traducao": "Toka\nWhaaaaaaat?!"}
+{"id": "b036.044E1", "traducao": "Liz\nBwuh-whaaaaaat?!"}
 {"id": "b036.045D0", "traducao": "{PERS:2}\nNo idea what happened, but\nlooks like we're okay!"}
 {"id": "b036.04625", "traducao": "{PERS:0}\nLet's get all the way across before\nthe bridge opens again!"}
-{"id": "b036.04D38", "traducao": "Toka\nAh, the follies of a frisky youth!\nOnce in heat, I can't stop—or whatnot!"}
-{"id": "b036.04D6A", "traducao": "Gee\nGe-gek?!"}
-{"id": "b036.04D89", "traducao": "Toka\nFear not,\nGee, my boy.{CAIXA}I am a gentleman...\nAnd any gentleman knows\na valet is a ballet, or whatnot!"}
-{"id": "b036.04DDF", "traducao": "Gee\nGe??????"}
-{"id": "b036.04DF9", "traducao": "Toka\nA gentleman abhors violence.\nBut verbal abuse? Adore it, or whatnot!{CAIXA}On to the tongue-lashing, or whatnot!\nSo racy the censors can't stay silent—\nah, dangerous lines galore!"}
-{"id": "b036.04E78", "traducao": "Gee\nGe-gek-ge-ge-ge-ge-geee\nge-gek-ge"}
-{"id": "b036.04EAC", "traducao": "Toka\nWhat's that?{CAIXA}What do we do if they still\ndon't flinch?!\n...Isn't it obvious, or whatnot...{CAIXA}Smack 'em and smack 'em\ntill they do as they're told—\nthen pound 'em flat!{CAIXA}Tossing aside the gentleman's mask—\nthe age of the intellectual yakuza\nis over, or whatnot..."}
+{"id": "b036.04D38", "traducao": "Liz\nAh, the follies of rambunctious youth!\nOnce in heat, I can't stop, or whatnot!"}
+{"id": "b036.04D6A", "traducao": "Ard\nGe-gek?!"}
+{"id": "b036.04D89", "traducao": "Liz\nRest easy,\nArd, my boy.{CAIXA}Yours truly is a gentleman...\nAnd every true gentleman knows\na valet does ballet, or whatnot!"}
+{"id": "b036.04DDF", "traducao": "Ard\nGe??????"}
+{"id": "b036.04DF9", "traducao": "Liz\nA gentleman abhors physical violence.\nVerbal abuse? Adore it, or whatnot!{CAIXA}Time to prep a royal tongue-lashing!\nLines so spicy the censors'll sweat—\npushing the envelope left and right!"}
+{"id": "b036.04E78", "traducao": "Ard\nGe-gek-ge-ge-ge-ge-geee\nge-gek-ge"}
+{"id": "b036.04EAC", "traducao": "Liz\nCome again?{CAIXA}\"What if they still don't flinch,\"\nyou ask?!\n...Isn't it obvious, or whatnot...{CAIXA}We thrash 'em and thrash 'em\ntill they do as they're told—\nand then we pound 'em flat!{CAIXA}Off comes the gentleman's mask!\nThe age of the intellectual mobster\nis dead and gone, or whatnot..."}
 {"id": "b037.008A8", "traducao": "Trap Room"}
 {"id": "b037.009EB", "traducao": "Enter debug mode?\nYes\nNo{LISTA:2}"}
 {"id": "b037.026E3", "traducao": "Voice from the Stone Tablet\nI am the one who governs Death:\nGe Ramtos...{CAIXA}You who desire my power,\nreceive it."}
@@ -5143,144 +5143,144 @@
 {"id": "b038.0232E", "traducao": "{PERS:0}\nIt's just how things played out, but\nI really can't just ignore them...{CAIXA}...Or can I?\nI don't know...\nI just don't know..."}
 {"id": "b038.0238D", "traducao": "{PERS:1}\nHow exactly did we get dragged\ninto a mess like this?!{CAIXA}...Good grief."}
 {"id": "b038.023D3", "traducao": "{PERS:2}\nUgh, jeez, I dunno...\nChampions of justice get a raw deal!"}
-{"id": "b038.025B9", "traducao": "Toka\nYou'd just leave me here, or whatnot?!\nIt's yours truly, whom you all adore!"}
+{"id": "b038.025B9", "traducao": "Liz\nYou'd just leave me here, or whatnot?!\nIt's yours truly—the one you all adore!"}
 {"id": "b038.026B9", "traducao": "{PERS:0}\nWe could just leave them, but\nI wouldn't be able to sleep at night..."}
 {"id": "b038.026E9", "traducao": "{PERS:1}\nIf they're comrades (?),\nI can't abandon them..."}
 {"id": "b038.0271A", "traducao": "{PERS:2}\nUgh, jeez, seriously...\nWe can't just leave them!"}
-{"id": "b038.02BCA", "traducao": "Gee\nGe-ge-ge, ge-ge-ge-ge,\ngeee-ge, ge-ge-ge-ge!"}
-{"id": "b038.02D10", "traducao": "Gee\nGek-ge-geeeee...{F05B}"}
-{"id": "b038.02D28", "traducao": "Toka\nI-is there a doctor\nin the house, or whatnot?!"}
-{"id": "b038.02D58", "traducao": "Gee\nGeeeeeeee!{F05B}"}
+{"id": "b038.02BCA", "traducao": "Ard\nGe-ge-ge, ge-ge-ge-ge,\ngeee-ge, ge-ge-ge-ge!"}
+{"id": "b038.02D10", "traducao": "Ard\nGek-ge-geeeee...{F05B}"}
+{"id": "b038.02D28", "traducao": "Liz\nI-is there a doctor\nin the house, or whatnot?!"}
+{"id": "b038.02D58", "traducao": "Ard\nGeeeeeeee!{F05B}"}
 {"id": "b038.03383", "traducao": "{PERS:0}\n...?!\nThe wall's moving!"}
 {"id": "b038.033AE", "traducao": "{PERS:1}\nA trap?!"}
 {"id": "b038.033D1", "traducao": "{PERS:2}\nNo way?!\nI can't believe this!"}
 {"id": "b038.034E9", "traducao": "* Bolt Fanning is a Bayonet cartridge\nfor {PERS:0}.{CAIXA}* Use it as an item to add\na new magazine to the Bayonet.{CAIXA}* Performs a combined slash-and-shot\nattack on a single enemy."}
-{"id": "b038.035DE", "traducao": "Eerie Scream Piercing the Darkness\nOhhh, woe is meeee!\nHeeelp meee, pleeease!!"}
+{"id": "b038.035DE", "traducao": "Eerie Scream Piercing the Darkness\nOhhh, mercy meeee!\nSomebody saaave meee!!"}
 {"id": "b038.03709", "traducao": "{PERS:0}\nWhoa?!"}
-{"id": "b038.03721", "traducao": "{PERS:2}\nWhen something's this obviously fishy,\ndon't you kinda have to admire it?"}
-{"id": "b038.03750", "traducao": "{PERS:0}\n—Still, turning a blind eye to it\nwouldn't be right, I guess."}
-{"id": "b038.03779", "traducao": "{PERS:2}\nWell, in this case, it'd be more like\nturning a deaf ear."}
-{"id": "b038.03A44", "traducao": "Lizard Man A\nAh, I say there, noble traveler!\nUndo this senseless cruelty, or whatnot!"}
+{"id": "b038.03721", "traducao": "{PERS:2}\nWhen something's this blatantly shady,\ndon't you kinda have to admire it?"}
+{"id": "b038.03750", "traducao": "{PERS:0}\nStill, pretending we didn't see anything\nwouldn't sit right, would it?"}
+{"id": "b038.03779", "traducao": "{PERS:2}\nPretty sure you mean pretending\nwe didn't hear anything."}
+{"id": "b038.03A44", "traducao": "Lizard Man A\nAh, good travelers! Deliver us from\nthis senseless cruelty, or whatnot!"}
 {"id": "b038.03A82", "traducao": "Lizard Man B\nGeee!"}
-{"id": "b038.03AD9", "traducao": "{PERS:0}\n(Who are those guys?)"}
-{"id": "b038.03AF4", "traducao": "{PERS:2}\n(Is that a person? A lizard?\nOr is it just a costume, like it looks?)"}
-{"id": "b038.03B2A", "traducao": "{PERS:0}\n(—If they are, the suits fit too well.){CAIXA}(Don't tell me...)"}
-{"id": "b038.03B57", "traducao": "{PERS:2}\n(Hmm...\nNah, I don't think so.)"}
-{"id": "b038.03BB7", "traducao": "Lizard Man A\nQuit chattering over there!\nAre words truly so powerless?!{CAIXA}Not a hand, a foot, nor even a tail\ncan we lift! Our spirits and fortunes\nare plummeting, or so it would seem..."}
+{"id": "b038.03AD9", "traducao": "{PERS:0}\n(What even are those guys?)"}
+{"id": "b038.03AF4", "traducao": "{PERS:2}\n(People? Lizards?\nOr just guys in lizard suits?)"}
+{"id": "b038.03B2A", "traducao": "{PERS:0}\n(If those are suits, they fit way\ntoo well.){CAIXA}(Wait... don't tell me...)"}
+{"id": "b038.03B57", "traducao": "{PERS:2}\n(Hmm...\nNah, couldn't be.)"}
+{"id": "b038.03BB7", "traducao": "Lizard Man A\nQuit whispering over there!\nAre words truly so powerless?!{CAIXA}Bound hand, foot, and even tail,\nour consciousness and our fortunes\nare both taking a nosedive..."}
 {"id": "b038.03C42", "traducao": "{PERS:2}\nI don't really get it, but if we leave\nthem like this, I won't sleep well."}
 {"id": "b038.03C70", "traducao": "{PERS:0}\nWe'll get the details\nafter we save them!"}
-{"id": "b038.03E4F", "traducao": "Lizard Man A\nHuff... puff...\nI nearly perished on duty for nothing!"}
+{"id": "b038.03E4F", "traducao": "Lizard Man A\nWheeze... pant... I nearly perished\nin the line of duty for nothing!"}
 {"id": "b038.03EBA", "traducao": "{PERS:0}\nAll right!\nLet's keep moving!!"}
-{"id": "b038.03F69", "traducao": "Lizard Man A\nAh?! Is this the moment the heroes'\nadventure begins, or whatnot?!"}
+{"id": "b038.03F69", "traducao": "Lizard Man A\nAha?! Is this where the heroes' grand\nadventure begins, or whatnot?!"}
 {"id": "b038.03FA8", "traducao": "{PERS:0}\nIt's dangerous here.\nYou two should get to safety."}
-{"id": "b038.03FCF", "traducao": "Lizard Man A\nI'm so glad you asked!"}
-{"id": "b038.03FEF", "traducao": "{PERS:0}\nAsked what?"}
-{"id": "b038.0400B", "traducao": "Lizard Man A\nMy name is Toka!\nAnd this is my assistant—"}
+{"id": "b038.03FCF", "traducao": "Lizard Man A\nI thought you'd never ask!"}
+{"id": "b038.03FEF", "traducao": "{PERS:0}\nAsk what?!"}
+{"id": "b038.0400B", "traducao": "Lizard Man A\nMy name is Liz!\nAnd this here is my assistant—"}
 {"id": "b038.04045", "traducao": "Lizard Man B\nGek-geee!"}
-{"id": "b038.0407C", "traducao": "Toka\nGee!"}
+{"id": "b038.0407C", "traducao": "Liz\nArd!"}
 {"id": "b038.04095", "traducao": "{PERS:2}\nNo way?!\nYou can understand him?"}
-{"id": "b038.040BE", "traducao": "Toka\nNaturally! Our partnership goes back\nmore than a couple of molts, after all.{10}"}
+{"id": "b038.040BE", "traducao": "Liz\nNaturally! Our partnership spans\nfar more than two or three molts!{10}"}
 {"id": "b038.040F7", "traducao": "Right?"}
-{"id": "b038.04117", "traducao": "Gee\nGeee."}
+{"id": "b038.04117", "traducao": "Ard\nGeee."}
 {"id": "b038.04137", "traducao": "{PERS:0}\n...You two.\nWhat are you doing here?"}
-{"id": "b038.04194", "traducao": "Toka\nAs you can plainly see, we are\nkindhearted children of science!"}
-{"id": "b038.0426E", "traducao": "Toka\nAny way you look at us..."}
-{"id": "b038.042BE", "traducao": "{PERS:2}\nYou don't look it,\nbut go on."}
-{"id": "b038.042E1", "traducao": "Toka\nThis whole area is a volcanic belt\nof indescribable splendor, you see.{CAIXA}All that geothermal heat, wasted daily!\nUse it peacefully for hot springs, and\ncome vacation season—heh heh heh...{CAIXA}Such is a scientist's true calling!\nCan't stop, won't stop, till it gushes!"}
-{"id": "b038.0437E", "traducao": "{PERS:0}\nThat's an admirable goal.\nNot that we can follow it...{CAIXA}Well, we'll be going."}
-{"id": "b038.0441C", "traducao": "Toka\nDon't leave me behiiind!{CAIXA}Now, here's a thought.\nHow about boosting your party's\nfighting strength, hmm?{CAIXA}Joys and sorrows will color the story\nahead, or whatnot... or they won't,\nor whatnot..."}
+{"id": "b038.04194", "traducao": "Liz\nAs you can plainly see, we are\ngentle-hearted children of science!"}
+{"id": "b038.0426E", "traducao": "Liz\nFrom every conceivable angle."}
+{"id": "b038.042BE", "traducao": "{PERS:2}\nNot from where I'm standing,\nbut go on."}
+{"id": "b038.042E1", "traducao": "Liz\nThis whole region is a volcanic belt\nof exquisite pedigree, you see.{CAIXA}All that geothermal heat, wasted daily!\nHarness it for peaceful hot springs,\nand come tourist season—heh heh heh...{CAIXA}Now that is a scientist's true calling!\nCan't stop, won't stop till it gushes!"}
+{"id": "b038.0437E", "traducao": "{PERS:0}\nVery noble of you.\nNot that we follow a word of it...{CAIXA}Anyway, we'll be going."}
+{"id": "b038.0441C", "traducao": "Liz\nDon't leave me behiiind!{CAIXA}Now, hear me out!\nHow about bolstering your party's\nfighting strength a notch, hmm?{CAIXA}Laughter and tears will spice up the\nplot ahead, or whatnot... or maybe\nthey won't, or whatnot..."}
 {"id": "b038.0449A", "traducao": "{PERS:0}\n...All right.{CAIXA}We'll stick together, but only\nthrough this observatory.\nJust don't slow us down."}
-{"id": "b038.044F9", "traducao": "Toka\nWowzaaa!\nMost humbly overjoyed!{CAIXA}Not slowing folks down is my unique,\nabsolute feat and specialty! I was\npractically born for this very day!"}
-{"id": "b038.04585", "traducao": "Gee\nGek-gek-geee!"}
-{"id": "b038.045AF", "traducao": "Toka\nYou ought to bow to me thrice at least,\nbut we cool types live by honor, so...{CAIXA}As your master strategist,\nI shall humbly join your ranks.\nRely on us henceforth!"}
+{"id": "b038.044F9", "traducao": "Liz\nWowzaaa!\nI am most humbly ecstatic!{CAIXA}Not slowing people down is my one true\nmasterstroke and crowning specialty!\nI was practically born for this day!"}
+{"id": "b038.04585", "traducao": "Ard\nGek-gek-geee!"}
+{"id": "b038.045AF", "traducao": "Liz\nOrdinarily I require three formal bows,\nbut cool men of honor stand on grace.{CAIXA}As your master tactician, I shall\nhumbly join your banner.\nCount on us henceforth!"}
 {"id": "b038.047BB", "traducao": "{PERS:0}\nThat lever..."}
 {"id": "b038.047DE", "traducao": "{PERS:1}\nThat's it..."}
 {"id": "b038.047FD", "traducao": "{PERS:2}\nThat's gotta be it..."}
-{"id": "b038.049BF", "traducao": "Toka\nI can seeee it!"}
+{"id": "b038.049BF", "traducao": "Liz\nI can seeee it!"}
 {"id": "b038.049D9", "traducao": "{PERS:2}\nDon't yell like that!\nIt echoes in here!"}
-{"id": "b038.049FD", "traducao": "Toka\nSo the point is to flip the lever\non the other side, yes?{CAIXA}Just now, a vision flashed behind my\neyelids: yours truly, floating like a\nbutterfly, stinging levers like a bee...{CAIXA}The title of Ace is mine\nfor the taking! Heh heh heh..."}
+{"id": "b038.049FD", "traducao": "Liz\nWe simply need to throw that lever\non the far side, yes?{CAIXA}A vision just flashed behind my lids:\nyours truly, floating like a butterfly,\nstinging that lever like a bee...{CAIXA}The title of Flying Ace is as good\nas mine! Heh heh heh..."}
 {"id": "b038.04A91", "traducao": "{PERS:0}\nYou've got some kind of plan?"}
-{"id": "b038.04AB6", "traducao": "Toka\nScience-backed plans? More than I\ncan count on two hands, or whatnot!{CAIXA}But I suspect you'd prefer one\nwith a certain element of surprise,\nhmm?{CAIXA}You know, like the selfish hopes\none pins on a new transfer student."}
+{"id": "b038.04AB6", "traducao": "Liz\nScientifically proven plans? More than\nI can count on two hands, or whatnot!{CAIXA}Yet I sense you're craving something\nwith a dash of the unexpected, hmm?{CAIXA}Like those wildly unfair hopes everyone\npins on the new transfer student."}
 {"id": "b038.04B46", "traducao": "{PERS:0}\nWhatever it is,\njust make it quick."}
-{"id": "b038.04B99", "traducao": "Toka\nHotheads lose out, as they say,\nor say not, or whatnot!{CAIXA}Be that as it may, none of that has\nthe slightest bearing on the record\nof an Ace.{CAIXA}Here we go, Gee!\nFriendship Cross!!"}
-{"id": "b038.04C20", "traducao": "Gee\nGeee!!"}
-{"id": "b038.04EC9", "traducao": "Toka\n...M-my memories are violating\nmy airspace..."}
+{"id": "b038.04B99", "traducao": "Liz\nHaste makes waste, as they say—\nor don't say, or whatnot!{CAIXA}Be that as it may, petty details hold\nzero sway over a Flying Ace's record!{CAIXA}Let's hit it, Ard!\nFriendship Cross!!"}
+{"id": "b038.04C20", "traducao": "Ard\nGeee!!"}
+{"id": "b038.04EC9", "traducao": "Liz\n...M-my fondest memories are violating\nmy airspace..."}
 {"id": "b038.04EEF", "traducao": "{PERS:0}\nThat's your whole life flashing by!\nThis is bad!"}
-{"id": "b038.0528F", "traducao": "Toka\nPunch-druuunk,\nlive-for-the-momeeent (and so it goes)"}
-{"id": "b038.052C3", "traducao": "{PERS:0}\nYou okay, Ace?!"}
-{"id": "b038.052DF", "traducao": "Toka\nMy homing instinct dragged yours truly\nback from the secret garden.{CAIXA}A sound mind dwells in a sound body,\nor so the old drivel goes.\nQuite so, quite so..."}
+{"id": "b038.0528F", "traducao": "Liz\nPunch-druuunk dreamerrr,\nlivin' for the momeeent (yeah, baby!)"}
+{"id": "b038.052C3", "traducao": "{PERS:0}\nYou still with us, Flying Ace?!"}
+{"id": "b038.052DF", "traducao": "Liz\nPure homing instinct dragged yours\ntruly back from the secret garden.{CAIXA}\"A sound mind dwells in a sound body\"—\nwhat age-old hogwash that is.\nHonestly, the nerve..."}
 {"id": "b038.055B3", "traducao": "{PERS:0}\nLooks like the trap\nreset, at least, but..."}
 {"id": "b038.055DF", "traducao": "{PERS:2}\nThat doesn't actually fix anything!\nSo what now?"}
-{"id": "b038.05626", "traducao": "Toka\nOnly a greenhorn would just flail\nin an unprecedented crisis, or whatnot!"}
+{"id": "b038.05626", "traducao": "Liz\nFlailing in an unprecedented crisis is\nthe mark of a greenhorn, or whatnot!"}
 {"id": "b038.0565D", "traducao": "{PERS:0}\nGot any ideas?"}
-{"id": "b038.056A8", "traducao": "Toka\nI've waited ages to hear that!{CAIXA}Why, it's simple!\nWe just dash through before the wall\nfinishes closing, or whatnot!{CAIXA}Just like\na gazelle!"}
-{"id": "b038.0575A", "traducao": "{PERS:0}\nWith you two, it'll be more like\na frilled lizard...{CAIXA}Well, fine.\nIt's probably worth a shot."}
-{"id": "b038.059D3", "traducao": "Gee\nGek-geeeee..."}
-{"id": "b038.05A17", "traducao": "Toka\nAhh?!\nWhat a tragedy!{CAIXA}I shall come to your aid!\nEven at the cost of my own life!\nLet's go, Bushidooo!!"}
-{"id": "b038.05AA2", "traducao": "Toka\nHeave-ho! Heave-ho!\nAin't it grand?! Ain't it grand?!"}
+{"id": "b038.056A8", "traducao": "Liz\nI've waited ages for that cue!{CAIXA}Why, it's elementary!\nWe simply sprint through before the\nwall slams shut, or whatnot!{CAIXA}Graceful as\na gazelle!"}
+{"id": "b038.0575A", "traducao": "{PERS:0}\nOn you two, it's gonna look more like\na frilled lizard...{CAIXA}Still, fair enough.\nMight as well give it a shot."}
+{"id": "b038.059D3", "traducao": "Ard\nGek-geeeee..."}
+{"id": "b038.05A17", "traducao": "Liz\nGasp?!\nOh, what unspeakable tragedy!{CAIXA}Fear not, I come to your aid—\neven at the cost of my own life!\nLet's go, Bushidooo!!"}
+{"id": "b038.05AA2", "traducao": "Liz\nHeave-ho! Heave-ho!\nAin't life grand?! Ain't life grand?!"}
 {"id": "b038.05AD9", "traducao": "{PERS:0}\nWhat are you doing?!\nAre you just going to cheer?!{10}"}
 {"id": "b038.05B1F", "traducao": "Fine, then we'll just have to\nhandle this ourselves!"}
-{"id": "b038.05D8B", "traducao": "Gee\nGek-ge, ge-ge-ge-ge,\nge-ge-ge-ge, geee-geee{CAIXA}Ge-ge-ge, ge-ge-ge-ge,\ngeee-geee-geee,\ngek-ge-ge-geee, gek-gek-ge{CAIXA}Ge-gek-gek-ge,\nge-ge-ge-geee, geeek-ge,\ngek-ge, ge-ge-ge-ge"}
-{"id": "b038.05E10", "traducao": "Toka\n\"Thank you,\" is what he says.\nGee, that is."}
+{"id": "b038.05D8B", "traducao": "Ard\nGek-ge, ge-ge-ge-ge,\nge-ge-ge-ge, geee-geee{CAIXA}Ge-ge-ge, ge-ge-ge-ge,\ngeee-geee-geee,\ngek-ge-ge-geee, gek-gek-ge{CAIXA}Ge-gek-gek-ge,\nge-ge-ge-geee, geeek-ge,\ngek-ge, ge-ge-ge-ge"}
+{"id": "b038.05E10", "traducao": "Liz\n\"Thanks,\" he says.\nArd, that is."}
 {"id": "b038.05E39", "traducao": "{PERS:2}\nThat's it?!"}
-{"id": "b038.05E51", "traducao": "{PERS:0}\nAre you even translating that right...?{CAIXA}Besides, your partner was in\nserious trouble, and you were doing\nsome ridiculous holy-roller dance!"}
-{"id": "b038.05EB5", "traducao": "Toka\nOho... A holy-roller dance?\nHow very esoteric of you.{CAIXA}That was no holy-roller dance, but a\nrite of \"guaranteed satisfaction,\" or\nwhatnot, all the rage in Agartha..."}
+{"id": "b038.05E51", "traducao": "{PERS:0}\nAre you sure you translated all that\nright...?{CAIXA}Besides, your partner was in mortal\ndanger and you broke into some\nridiculous revival dance!"}
+{"id": "b038.05EB5", "traducao": "Liz\nOho... A revival dance?\nWhat a deep-cut reference!{CAIXA}That was no revival dance, mind you,\nbut a rite of \"guaranteed satisfaction\"\nall the rage in Agartha, or whatnot..."}
 {"id": "b038.05F3B", "traducao": "{PERS:0}\nLet's keep moving.\nStop dawdling."}
-{"id": "b038.05F74", "traducao": "Toka\nWhat?!{CAIXA}To silence a man of learning...\nwhy, that's as good as a death\nsentence, is it not? In practical terms!"}
+{"id": "b038.05F74", "traducao": "Liz\nHave you no heart?!{CAIXA}Silencing a man of learning mid-speech\nis practically handing down a death\nsentence, is it not?! Functionally!"}
 {"id": "b038.063BE", "traducao": "{PERS:2}\nAnother lever, huh?\nAnd one of those kinds again..."}
-{"id": "b038.06446", "traducao": "Toka\nWhy do you gaze upon yours truly so?\nAnd so ardently it's hard to bear!{CAIXA}Alas, I have but one body, you know!"}
-{"id": "b038.06498", "traducao": "{PERS:0}\nWell, I figured a scientist\nmight be able to do something about it.{CAIXA}...You know, scientifically."}
-{"id": "b038.064EF", "traducao": "Toka\n—Understood! I shall jump!{CAIXA}Your scientific hopes make me strong!\nBetween miracles and what-have-you lies\na mere skin's width, as I shall now—"}
-{"id": "b038.0655C", "traducao": "{PERS:0}\nF-fly—{CAIXA}Forget scientific—\nthat's not even a clever trick."}
-{"id": "b038.06621", "traducao": "Toka\nHere we go, Gee!\nFriendship Cross!!"}
-{"id": "b038.0676E", "traducao": "Toka\nTottenpah\nNyanparariiii!"}
+{"id": "b038.06446", "traducao": "Liz\nWhy fix yours truly with such stares?\nSuch burning passion is hard to bear!{CAIXA}Alas, I have but one body to give!"}
+{"id": "b038.06498", "traducao": "{PERS:0}\nNo, I just figured a scientist might\nhave a way to reach it.{CAIXA}...You know. Scientifically."}
+{"id": "b038.064EF", "traducao": "Liz\nSay no more! Watch me take flight!{CAIXA}Your scientific faith empowers me!\nBetween miracles and whatsit lies\nbut a razor-thin line, as I now prove—"}
+{"id": "b038.0655C", "traducao": "{PERS:0}\nT-take flight—?!{CAIXA}Forget science—you didn't even try\nto use your head!"}
+{"id": "b038.06621", "traducao": "Liz\nLet's hit it, Ard!\nFriendship Cross!!"}
+{"id": "b038.0676E", "traducao": "Liz\nTottenpah\nNyanparariiii!"}
 {"id": "b038.068CD", "traducao": "{PERS:0}\nLet's keep moving!"}
 {"id": "b038.0699F", "traducao": "{PERS:2}\nUm, hey, {PERS:0}...\nThey're staring at us..."}
 {"id": "b038.069C4", "traducao": "{PERS:0}\nDon't make eye contact.{CAIXA}It won't turn us to stone, but\neverything he's done so far proves\nwe could lose consciousness!"}
 {"id": "b038.06A4A", "traducao": "{PERS:0}\n...{PAUSA:30}...{PAUSA:30}...{PAUSA:30}..."}
-{"id": "b038.06A79", "traducao": "Toka\nYou'd abandon me here, or whatnot?!\nMe, yours truly, whom you all adored!"}
+{"id": "b038.06A79", "traducao": "Liz\nYou'd abandon me here, or whatnot?!\nYours truly, whom you all adored?!"}
 {"id": "b038.06AAF", "traducao": "{PERS:0}\n...Sorry.\nAnyway, I'll look for a way to help."}
-{"id": "b038.06ADB", "traducao": "Toka\nPromise! You absolutely promise!!"}
-{"id": "b038.06E09", "traducao": "Toka\nToo slow!{CAIXA}You took so long, I nearly cracked\nopen the poetry collection\nI'd tucked away in secret!"}
-{"id": "b038.06E52", "traducao": "{PERS:0}\nVerse or worse, I don't care...\nJust come on, let's keep moving."}
-{"id": "b038.06E82", "traducao": "Toka\nMy! Spat out like something vile!\nOr shall we call it... brusque?!"}
-{"id": "b038.0710B", "traducao": "Toka\n...{PAUSA:30}...{PAUSA:30}...{PAUSA:30}...{CAIXA}Oho, this is really quite something..."}
-{"id": "b038.07165", "traducao": "Toka\nHmm... It's packed with things\nthey don't teach you in school!"}
+{"id": "b038.06ADB", "traducao": "Liz\nPromise! You swear on your honor!!"}
+{"id": "b038.06E09", "traducao": "Liz\nLate! Too late!{CAIXA}You took so long, I nearly cracked\nopen the book of verse I keep tucked\naway in secret!"}
+{"id": "b038.06E52", "traducao": "{PERS:0}\nVerse or hearse, I don't care...\nCome on, let's keep moving."}
+{"id": "b038.06E82", "traducao": "Liz\nMy word! Spat out like venom!\nOr is \"icy brush-off\" the term?!"}
+{"id": "b038.0710B", "traducao": "Liz\n...{PAUSA:30}...{PAUSA:30}...{PAUSA:30}...{CAIXA}Oho, now isn't this intriguing..."}
+{"id": "b038.07165", "traducao": "Liz\nMm-hmm... Packed with mysteries\nthey never teach you in school!"}
 {"id": "b038.07191", "traducao": "{PERS:0}\nJust explain it. Briefly!"}
-{"id": "b038.071AC", "traducao": "Toka\nInside the mouth... and quite far\nback, at that, there is a switch.{CAIXA}Merely pondering the link between this\nswitch and the blocks in our path\nleaves me weak in the knees, or whatnot!"}
+{"id": "b038.071AC", "traducao": "Liz\nDeep inside the mouth—remarkably far\nback, in fact—lurks a switch.{CAIXA}Merely pondering its link to those\nblocks barring our path leaves me\nweak in the knees, or whatnot!"}
 {"id": "b038.07299", "traducao": "{PERS:0}\nHuh...?\nI can't reach it..."}
-{"id": "b038.0730F", "traducao": "Toka\nEeeeeek!\nI-I'm so sorryyy!!"}
+{"id": "b038.0730F", "traducao": "Liz\nEeeeeek!\nI-I'm terribly sorryyy!!"}
 {"id": "b038.0733A", "traducao": "{PERS:0}\nWhat is it now?!"}
-{"id": "b038.07366", "traducao": "Toka\nHow frightful...{CAIXA}Wh-what a thing yours truly\nhas thought up!"}
+{"id": "b038.07366", "traducao": "Liz\nFrightful...{CAIXA}Wh-what a terrifying stroke of genius\nyours truly just conceived!"}
 {"id": "b038.0739F", "traducao": "{PERS:0}\nI hate to spoil your scientific high,\nbut if you've got a plan, let's hear it."}
-{"id": "b038.073F3", "traducao": "Toka\nWhy, it's easy, sonny!{F047}{CAIXA}Using our supple, graceful tails,\nthe rest is... come hell or high\nmountain..."}
+{"id": "b038.073F3", "traducao": "Liz\nWhy, child's play, sonny!{F047}{CAIXA}With one flick of our supple, graceful\ntails, the rest is... come hell\nor immovable mountain..."}
 {"id": "b038.07447", "traducao": "{PERS:0}\nPlease.{CAIXA}I know I'm the one asking, but\nif at all possible,\ntry not to make things worse."}
-{"id": "b038.07485", "traducao": "Toka\nBear in mind that \"discretion\" is\nmy specialty, second only to \"kindness.\""}
-{"id": "b038.074E0", "traducao": "Toka\nI'm counting on you, Gee!\nThe time has come to show your power!"}
-{"id": "b038.07523", "traducao": "Gee\nGe-geee!"}
+{"id": "b038.07485", "traducao": "Liz\nBear in mind that \"discretion\" is my\nforte, second only to \"kindness.\""}
+{"id": "b038.074E0", "traducao": "Liz\nCounting on you, Ard!\nYour hour to shine has arrived!"}
+{"id": "b038.07523", "traducao": "Ard\nGe-geee!"}
 {"id": "b038.076B6", "traducao": "{PERS:0}\nYour partner...\nseems to be trying to say something..."}
-{"id": "b038.076F8", "traducao": "Toka\nApparently...{CAIXA}Taken before bed, calcium absorbs better\nor worse, or whatnot (Note: better).\nTruly, what a lizard-scare!"}
+{"id": "b038.076F8", "traducao": "Liz\nLet's see here...{CAIXA}\"Calcium before bed absorbs better—or\nworse, or whatnot.\" (Note: better.)\nTalk about crying lizard!"}
 {"id": "b038.07760", "traducao": "{PERS:0}\nA grown adult is pleading with you,\nin tears, in front of everyone.{CAIXA}There's no way that's what he's saying."}
-{"id": "b038.077E3", "traducao": "Toka\nIndeed, that stands to reason.{CAIXA}It seems his tail has gotten\ncaught in the switch.\nWhat shall we do...?"}
-{"id": "b038.07827", "traducao": "Toka\n(Leaving him to die right here\nis one option, of course...){CAIXA}(The rascal has surely lived\nlong enough, or whatnot...)"}
+{"id": "b038.077E3", "traducao": "Liz\nQuite right, quite right.{CAIXA}His tail appears to be clamped fast\ninside the switch.\nHow would you care to proceed...?"}
+{"id": "b038.07827", "traducao": "Liz\n(Leaving him to perish right here\nis certainly one option...){CAIXA}(The poor rascal's lived plenty long\nalready, or whatnot...)"}
 {"id": "b038.0789D", "traducao": "{PERS:0}\nWh-wait, isn't that\nincitement to murder?!{CAIXA}Don't drag us into\nyour insanity!{CAIXA}Let's get him out of there, now."}
-{"id": "b038.078F1", "traducao": "Toka\nYou nearly abandoned me earlier...\nMe, tied for No. 1 Dream Scientist..."}
-{"id": "b038.07C50", "traducao": "Gee\nGek-ge, ge-ge-ge\nGeee, geee!"}
-{"id": "b038.07C78", "traducao": "Toka\nHe says he's \"much obliged\"\nthat you saved him, or whatnot...{CAIXA}Mm, now this is quality\nhuman drama."}
+{"id": "b038.078F1", "traducao": "Liz\nYet you nearly ditched ME earlier...\nTied for No. 1 Dream Scientist..."}
+{"id": "b038.07C50", "traducao": "Ard\nGek-ge, ge-ge-ge\nGeee, geee!"}
+{"id": "b038.07C78", "traducao": "Liz\nHe says he is \"much obliged\" for the\nrescue, or whatnot...{CAIXA}Mm. Now this is prestige\nhuman drama."}
 {"id": "b038.07CD4", "traducao": "{PERS:0}\nIt's like one problem keeps\nswelling into ten, even twenty...{CAIXA}How do you manage to attract\ntrouble so spectacularly?"}
-{"id": "b038.07D2F", "traducao": "Toka\nTrouble \"snowcones\"—\nas the saying goes, yes?"}
-{"id": "b038.07D5F", "traducao": "{PERS:0}\nYou mean trouble \"snowballing.\"\nAnd that's no joke, so knock it off..."}
+{"id": "b038.07D2F", "traducao": "Liz\nAh, trouble \"piling up like a body\ncount,\" as the saying goes?"}
+{"id": "b038.07D5F", "traducao": "{PERS:0}\nYou mean trouble \"snowballing.\"\nQuit making everything sound so morbid."}
 {"id": "b038.0800B", "traducao": "{PERS:0}\nThere's a lever\nover there."}
-{"id": "b038.08045", "traducao": "Toka\nYes, there is a lever."}
-{"id": "b038.0807F", "traducao": "Toka\nCould it be that yours truly is\nbeing scrambled again, or whatnot?"}
-{"id": "b038.080B0", "traducao": "{PERS:0}\nYou're not even fighting in battles,\nso you could at least do this much.{CAIXA}Besides, I'd say a great supporting\nactor knows when his cue is coming\nand nails it every time.{CAIXA}...Scientifically speaking."}
-{"id": "b038.0815C", "traducao": "Toka\nHngh!\nScience?!{CAIXA}Well, if it's science,\nthen it cannot be helped.\nAs a humble man of science...{CAIXA}Very well!\nLet the Worldwide Wonder Show begin!"}
-{"id": "b038.08320", "traducao": "Toka\nAre you watching, folks?!{CAIXA}Is the pinnacle of modern science\nbringing dreams and hope\nto all who behold it?!"}
+{"id": "b038.08045", "traducao": "Liz\nYes, there is a lever."}
+{"id": "b038.0807F", "traducao": "Liz\nDon't tell me yours truly is being\nscrambled for action again, or whatnot?"}
+{"id": "b038.080B0", "traducao": "{PERS:0}\nYou haven't lifted a finger in battle,\nso it's the least you can do.{CAIXA}Besides, a great supporting actor\nalways knows his cue and nails it.{CAIXA}...Scientifically speaking."}
+{"id": "b038.0815C", "traducao": "Liz\nGah!\nScience?!{CAIXA}Invoke science, and as a humble man\nof the lab coat, my hands are tied!{CAIXA}Very well!\nCurtain up on the World Wonder Show!"}
+{"id": "b038.08320", "traducao": "Liz\nAre you watching out there, folks?!{CAIXA}Behold the zenith of modern science,\nbringing dreams and hope to all!"}
 {"id": "b038.08372", "traducao": "{PERS:0}\nI may be witnessing the dangers\ninherent in science right now..."}
 {"id": "b038.083E0", "traducao": "{PERS:2}\nMore of a circus act than science, huh?"}
 {"id": "b038.0841A", "traducao": "{PERS:0}\nAll right, all right...\nNow pull that lever!"}
-{"id": "b038.08442", "traducao": "Toka\nHwaaachaaa!\nMy battle cry rings loud and prouuud..."}
-{"id": "b038.084EB", "traducao": "Toka\nWowza!\nTeleporrrt?!"}
+{"id": "b038.08442", "traducao": "Liz\nHwaaachaaa!\nWith a mighty kung-fu screeeech..."}
+{"id": "b038.084EB", "traducao": "Liz\nWowza!\nTeleporrrt?!"}
 {"id": "b038.08598", "traducao": "{PERS:2}\nWhoa!\nHe just vanished!!"}
 {"id": "b038.085BC", "traducao": "{PERS:0}\nHe never gets through anything unhurt...\nGuess he was born under an unlucky star."}
 {"id": "b038.0882E", "traducao": "{PERS:0}\nAnother lever!"}
@@ -5289,32 +5289,32 @@
 {"id": "b038.088F0", "traducao": "{PERS:2}\nHellooo! Hellooo!{CAIXA}...{PAUSA:30}...{PAUSA:30}...{PAUSA:30}...{10}"}
 {"id": "b038.08951", "traducao": "Um...\nisn't this kinda bad?"}
 {"id": "b038.0896B", "traducao": "{PERS:0}\nWhy does that guy make me nervous\neven when he's being quiet?!"}
-{"id": "b038.08ABF", "traducao": "Toka\nWowza!\nNot even ready for field deployment!!"}
-{"id": "b038.08AFA", "traducao": "Toka\nWowza!\nI shall go down with this ship!!"}
-{"id": "b038.08DB8", "traducao": "Toka\nHahh... hahh...\nShock therapy is hardly a gentle method!{CAIXA}Yours truly listens if you just ask...\nAnd in my tender youth, the whole block\nswore I could do it if I tried!"}
+{"id": "b038.08ABF", "traducao": "Liz\nWowza!\nNot even cleared for combat yeeet!!"}
+{"id": "b038.08AFA", "traducao": "Liz\nWowza!\nI go down with this shiiip!!"}
+{"id": "b038.08DB8", "traducao": "Liz\nWheeze... pant...\nShock therapy is hardly civilized!{CAIXA}A polite word suffices for yours truly!\nGrowing up, the whole neighborhood\nswore I \"could do it if I just tried\"!"}
 {"id": "b038.08E2F", "traducao": "{PERS:0}\nGlad to see you're in good shape.\nWhat a relief."}
-{"id": "b038.08E50", "traducao": "Toka\nHeh heh heh, but of course...{CAIXA}On the brink of death, I hypnotized\nmyself: \"I cannot die like this!\"\nAnd so, here I am, as you see!{CAIXA}Isn't being alive just wonderful?"}
+{"id": "b038.08E50", "traducao": "Liz\nHeh heh heh, naturally...{CAIXA}At death's door, I hypnotized myself:\n\"I refuse to die, even if it kills me!\"\nAnd behold—good as new!{CAIXA}Ah, isn't being alive grand?"}
 {"id": "b038.08EB6", "traducao": "{PERS:0}\nI don't care about your ode to life.\nJust get the lever."}
-{"id": "b038.08EF3", "traducao": "Toka\nHow dare you treat yours truly\nso dismissively?!{CAIXA}An unprecedented Judgment Day\nis close at hand!\nSomeday I'll show you all!"}
+{"id": "b038.08EF3", "traducao": "Liz\nSuch callous treatment of yours truly?!{CAIXA}The Day of Unprecedented Reckoning\nis nigh! Someday I'll show you all!"}
 {"id": "b038.0938B", "traducao": "{PERS:0}\nSo this is the Germatron Ore\n{NPC:0} was talking about..."}
-{"id": "b038.093BE", "traducao": "Toka\nIndeed, the very Germatron Ore\nyours truly has sought!{CAIXA}Far beyond any mail-order item\non the back cover of a magazine,\na true gem brimming with mystic power!"}
+{"id": "b038.093BE", "traducao": "Liz\nIndeed—the very Germatron Ore\nyours truly has been seeking!{CAIXA}No shady mail-order trinket on the back\nof a magazine can touch this baby—\nit's brimming with mystic power!"}
 {"id": "b038.09433", "traducao": "{PERS:0}\n{NPC:0} seems to be planning\nto use this to power something, but..."}
-{"id": "b038.09464", "traducao": "Toka\nGet this Germatron Ore, and presto—\nmass-produced giant monsters, easy!{CAIXA}That's how yours truly would do it!{CAIXA}...{PAUSA:30}...{PAUSA:30}...{PAUSA:30}...{CAIXA}What's wrong?\nWhy such a long face...?\nIt doesn't suit you."}
+{"id": "b038.09464", "traducao": "Liz\nWith this Germatron Ore, mass-producing\ngiant monsters is a total snap!{CAIXA}That's what yours truly would do!{CAIXA}...{PAUSA:30}...{PAUSA:30}...{PAUSA:30}...{CAIXA}What's wrong?\nWhy the grim faces...?\nDoesn't suit you."}
 {"id": "b038.094E3", "traducao": "{PERS:0}\nSay, you...\nWhat did you come here for again?"}
-{"id": "b038.0950D", "traducao": "Toka\nYours truly?{CAIXA}Isn't it obvious?\nThe Germatron Ore, of course!\nDon't you dare play dumb with me!"}
+{"id": "b038.0950D", "traducao": "Liz\nYours truly?{CAIXA}Why, the Germatron Ore, obviously!\nDon't play dumb with me now!"}
 {"id": "b038.0954D", "traducao": "{PERS:0}\nWe're here for\nthat same Germatron Ore, though..."}
-{"id": "b038.095A0", "traducao": "Toka\nWh-what did you say?!{CAIXA}The ore left in this lab was going to\nbuild me a monster to shake up these\npeaceful times! All ruined, or whatnot?!"}
+{"id": "b038.095A0", "traducao": "Liz\nWh-what did you just say?!{CAIXA}My plan to use this lab's ore to build\na monster and rattle these peaceful\ntimes—all ruined, or whatnot?!"}
 {"id": "b038.0960F", "traducao": "{PERS:0}\nSo that's what you were up to?!"}
-{"id": "b038.0963D", "traducao": "Toka\nIndeed I was!{CAIXA}Our bad luck began when the Undine\nI brought for calibration tests\nwent berserk on a whim, or whatnot!{CAIXA}I owe you fellows for saving me from\nnear-death... or not, or whatnot—but\nthat Germatron Ore ain't up for grabs!{CAIXA}That ore's my pledge of loyalty to\nOdessa, who swore I'd never be chased\nby the men in black again, ya hear!!{CAIXA}...{PAUSA:30}...{PAUSA:30}...{PAUSA:30}...{CAIXA}Wowza!\nWasn't that a leak of classified info,\nor whatnot? Just now...?"}
-{"id": "b038.0977E", "traducao": "Toka\n...Gentlemen, there is a traitor\namong us..."}
+{"id": "b038.0963D", "traducao": "Liz\nYou bet I was!{CAIXA}My luck soured the moment that Undine\nI brought for calibration tests went\nberserk on a whim, or whatnot!{CAIXA}Maybe I owe you fellows for saving me\nfrom near-death—or not, or whatnot—\nbut that Germatron Ore is mine!{CAIXA}It's my proof of loyalty to Odessa,\nwho swore the men in black would never\nhound us again, ya hear?!{CAIXA}...{PAUSA:30}...{PAUSA:30}...{PAUSA:30}...{CAIXA}Wowza!\nDid I just leak classified intel,\nor whatnot? Right out loud...?"}
+{"id": "b038.0977E", "traducao": "Liz\n...Gentlemen, there is a traitor\nin our midst..."}
 {"id": "b038.097A3", "traducao": "{PERS:0}\nIt's you! YOU!"}
 {"id": "b038.097BC", "traducao": "{PERS:2}\nI thought, \"Maybe... just maybe...\"\nbut I didn't think the maybe was real!"}
-{"id": "b038.097FA", "traducao": "Toka\nRaaaagh!\nBring it on!!{CAIXA}A fighting style too incredible to\nreveal quietly where no one sees...\nand I'll unleash it here, of all times!!"}
-{"id": "b038.099EB", "traducao": "Toka\nCurses, curses...\nIf only Bulgogidon had been finished..."}
+{"id": "b038.097FA", "traducao": "Liz\nRaaaagh!\nSo be it—bring it on!!{CAIXA}A fighting style far too magnificent\nto waste where no crowd can cheer—\nand I must unleash it here and now?!"}
+{"id": "b038.099EB", "traducao": "Liz\nCurses, curses...\nIf only Bulgogidon were finished..."}
 {"id": "b038.09A1A", "traducao": "{PERS:2}\nWhoa!\nHe got back up!!"}
-{"id": "b038.09A67", "traducao": "Toka\nUgh-gh-gh...{CAIXA}Sorry to have taken up your time...\nThings are gettin' too hard to follow,\nso we'll be takin' our leave!{CAIXA}But this is no rout!\nHistorians of future generations\nwill call it a courageous retreat!{CAIXA}—And now, please continue to enjoy\nyour adventure..."}
-{"id": "b038.09B1A", "traducao": "Let's go, Gee!"}
-{"id": "b038.09B35", "traducao": "Gee\nGeee-ge,\ngek-ge-ge-ge, geee!"}
+{"id": "b038.09A67", "traducao": "Liz\nUgh-gh-gh...{CAIXA}Sorry for puttin' you to all that\ntrouble... Events have grown baffling,\nso we'll be bowing out right here!{CAIXA}Make no mistake—this is no rout!\nFuture historians shall hail it\nas a valiant tactical retreat!{CAIXA}Now then, please continue to enjoy\nthe rest of your adventure..."}
+{"id": "b038.09B1A", "traducao": "Let's go, Ard!"}
+{"id": "b038.09B35", "traducao": "Ard\nGeee-ge,\ngek-ge-ge-ge, geee!"}
 {"id": "b038.09BFC", "traducao": "{PERS:0}\nSo they're Odessa, too..."}
 {"id": "b038.09C17", "traducao": "{PERS:1}\nCan't underestimate them."}
 {"id": "b038.09C2A", "traducao": "{PERS:2}\nYeah...\nThey even let guys like that join up.{CAIXA}Their open-mindedness is\nalmost terrifying..."}
@@ -5679,30 +5679,30 @@
 {"id": "b044.04077", "traducao": "{PERS:0}\nI've been relying on\n{PERS:1} this whole time.{CAIXA}I have to be stronger...\nmuch stronger than I've been\nuntil now.{CAIXA}Otherwise,\nI could never face {PERS:1} again."}
 {"id": "b044.040E4", "traducao": "{PERS:2}\nYeah, you're right."}
 {"id": "b044.040FA", "traducao": "{PERS:0}\nOkay, let's start the investigation!"}
-{"id": "b044.04262", "traducao": "A Familiar Voice\nT's for Tooo-ka, the lizaaard...\nC's for crickeeets... G's for Gesta..."}
-{"id": "b044.0445E", "traducao": "{PERS:0}\nWho's there?!{CAIXA}—Not that I don't know who it is...\nBut first, why is it always, always\nme who has to deal with these two?!"}
-{"id": "b044.044B7", "traducao": "Toka\nSome twist of fate draws the two\nof us together, or whatnot!"}
-{"id": "b044.04570", "traducao": "{PERS:2}\nHere they are—\nthe two critters from a different show."}
-{"id": "b044.04592", "traducao": "Toka\nSuch a brat, wounding folks so casually!\nHit my lonely-heart weak spot dead-on!"}
-{"id": "b044.045DC", "traducao": "Gee\nGek-ge-gek-ge!"}
-{"id": "b044.04604", "traducao": "{PERS:4}\nWhat are these things?\nBefore they anger me, they sicken me."}
-{"id": "b044.04635", "traducao": "Toka\nWhoa, we've only just met,\nand you talk to me like that?!{CAIXA}If you dislike yours truly's\nway-too-amazing you-know-what know-how\nthat much, then I misjudged ya, pal!{CAIXA}Against an idiot, even yours truly\nis helpless, or whatnot!"}
-{"id": "b044.046B2", "traducao": "{PERS:4}\n—{CAIXA}I shall cut them down."}
-{"id": "b044.04709", "traducao": "{PERS:0}\nWhoa, wait, wait, {PERS:4}!\nTaking them seriously never ends well!"}
-{"id": "b044.04745", "traducao": "Toka\nNothing but upsides—my approval\nratings are through the roof!{CAIXA}{17}"}
-{"id": "b044.04799", "traducao": "You can only hear such gracious words\nfrom yours truly here, probably—\nnowhere else in Filgaia! Cheer me on!!"}
-{"id": "b044.047F4", "traducao": "Gee\nGek-geee!\nGek-geee!"}
-{"id": "b044.04821", "traducao": "Toka\nFirst, I shall take you on\nwith this finely honed body of mine!{CAIXA}Come see, come look, come touch!\nJust don't faint from the shock,\nyou whippersnappers!"}
-{"id": "b044.0491C", "traducao": "Toka\nOh, I'm feeling so very...\npointlessly at one with the void!{CAIXA}Cuteness explosion! Infinite purity!\n—that's us, and we shall grant you\na journey into everlasting sleep!{CAIXA}We'll turn today\ninto tomorrow's legend, or whatnot!"}
-{"id": "b044.04A76", "traducao": "Toka\nThat was downright cruel of ya!{CAIXA}Well then, in keeping with\nthe rules of the genre(?), out comes\nthe giant robot, or whatnot!{CAIXA}{17}"}
-{"id": "b044.04AE2", "traducao": "Saying goodbye to you lot today\nis a teensy bit sad,\nbut, well, you know how it is.{CAIXA}Science always demands sacrifice—\nor so said some text I once perused,\nor maybe it didn't, or whatnot...{CAIXA}Anyway! Born from all the combat\ndata we've gathered so far—\nthe late-series scene-stealer!{CAIXA}Sortie! ARMS Killer!!\nRules and ethics be darned!\nLet's thump these thick-headed chumps!"}
-{"id": "b044.04D95", "traducao": "Toka\nEven the ARMS Killer, beloved\nby all of you...{CAIXA}{17}"}
-{"id": "b044.04DDA", "traducao": "Clearly, the world is crying out for\nBulgogidon's completion, or whatnot!\nAm I right?! Gentlemen!"}
+{"id": "b044.04262", "traducao": "A Familiar Voice\nL's for Liiiz, the lizaaard...\nI's for icky bugs... Z's for ze Gesta..."}
+{"id": "b044.0445E", "traducao": "{PERS:0}\nWho's there?!{CAIXA}Not that I even need to ask...\nSeriously, why am I always the one\nstuck dealing with these two?!"}
+{"id": "b044.044B7", "traducao": "Liz\nSome magnetic twist of fate keeps\ndrawing us together, or whatnot!"}
+{"id": "b044.04570", "traducao": "{PERS:2}\nSpeak of the devil—it's the two\ncritters from a whole different show."}
+{"id": "b044.04592", "traducao": "Liz\nWhat a cruel little lass, stabbing a\nlonely heart right in its weak spot!"}
+{"id": "b044.045DC", "traducao": "Ard\nGek-ge-gek-ge!"}
+{"id": "b044.04604", "traducao": "{PERS:4}\nWhat are these creatures?\nBefore they anger me, they sicken me."}
+{"id": "b044.04635", "traducao": "Liz\nWhoa, we've barely met, and that's\nthe greeting I get?!{CAIXA}If yours truly's mind-blowing\nwhatchamacallit know-how leaves you\ncold, then I misjudged ya, pal!{CAIXA}Against sheer idiocy, even yours truly\nis helpless, or whatnot!"}
+{"id": "b044.046B2", "traducao": "{PERS:4}\n...{CAIXA}I shall cut them down."}
+{"id": "b044.04709", "traducao": "{PERS:0}\nWhoa, hold on, {PERS:4}! Nothing good\ncomes of taking them seriously!"}
+{"id": "b044.04745", "traducao": "Liz\nNothing BUT good points—my approval\nratings are through the roof!{CAIXA}{17}"}
+{"id": "b044.04799", "traducao": "Filgaia's one and only venue to hear\nyours truly's pearls of wisdom—\nprobably! Root for us, folks!!"}
+{"id": "b044.047F4", "traducao": "Ard\nGek-geee!\nGek-geee!"}
+{"id": "b044.04821", "traducao": "Liz\nFirst, I'll oblige you personally\nwith this chiseled physique of mine!{CAIXA}Step right up—look, marvel, touch!\nJust try not to faint dead away,\nyou whippersnappers!"}
+{"id": "b044.0491C", "traducao": "Liz\nOoh, I've slipped right into a state\nof utterly pointless zen!{CAIXA}Explosive charm! Boundless purity!\nAllow us to send you on a one-way\nvoyage into eternal slumber!{CAIXA}We'll turn today's bout\ninto tomorrow's legend, or whatnot!"}
+{"id": "b044.04A76", "traducao": "Liz\nNow that was downright brutal of ya!{CAIXA}Very well—by the sacred rules of the\ngenre (?), cue the giant robot,\nor whatnot!{CAIXA}{17}"}
+{"id": "b044.04AE2", "traducao": "Bidding you lot farewell today\ntugs at the old heartstrings,\nbut hey, you know how it goes.{CAIXA}\"Scientific progress demands sacrifice,\"\nas some tome I once cracked declared—\nor didn't declare, or whatnot...{CAIXA}Regardless! Forged from all the combat\ndata we've gathered up to now—\nour late-season scene-stealer!{CAIXA}Roll out, ARMS Killer!!\nRegulations and ethics be darned!\nWallop these blockheads silly!"}
+{"id": "b044.04D95", "traducao": "Liz\nEven the ARMS Killer, beloved\nby fans everywhere...{CAIXA}{17}"}
+{"id": "b044.04DDA", "traducao": "Clearly, the world is crying out for\nBulgogidon's debut, or whatnot!\nAm I right, gentlemen?!"}
 {"id": "b044.04E16", "traducao": "{PERS:0}\nWhy do you side with Odessa?!{CAIXA}Stop lending Vinsfeld\nyour help—enough already!"}
-{"id": "b044.04E58", "traducao": "Toka\nWhose side we take is a lizard's\nown prerogative!{CAIXA}{17}"}
-{"id": "b044.04E9D", "traducao": "If all we're gonna get is some\ntwo-bit lecture, we'll come back\nlater, or whatnot!{CAIXA}{17}"}
-{"id": "b044.04ED8", "traducao": "Let's go, Gee!"}
-{"id": "b044.04EFF", "traducao": "Gee\nGe-ge-geee!"}
+{"id": "b044.04E58", "traducao": "Liz\nWhose side we take is a lizard's\nown prerogative!{CAIXA}{17}"}
+{"id": "b044.04E9D", "traducao": "Rather than sit through some two-bit\nlecture, we'll regroup and try again,\nor whatnot!{CAIXA}{17}"}
+{"id": "b044.04ED8", "traducao": "Let's go, Ard!"}
+{"id": "b044.04EFF", "traducao": "Ard\nGe-ge-geee!"}
 {"id": "b044.05141", "traducao": "{PERS:2}\nSigh... As usual, they ate up\na bunch of our time."}
 {"id": "b044.0516D", "traducao": "{PERS:4}\nA-are they always\nlike that...?!"}
 {"id": "b044.05193", "traducao": "{PERS:3}\nSeems like it.\nThis is only my second time, though."}
@@ -6410,131 +6410,131 @@
 {"id": "b060.03443", "traducao": "I am the one who governs Time,\nDan Dylam...\nYou who desire my power, receive it."}
 {"id": "b060.03485", "traducao": "My power is the power\nthat marks the flow of time,\nthat weaves the ages without end."}
 {"id": "b061.01707", "traducao": "* Choose.{ESCOLHA:6}"}
-{"id": "b061.01834", "traducao": "Toka\nY-you're running away, or whatnot?\nIt's yours truly, the one you all loved!{CAIXA}{17}"}
-{"id": "b061.01890", "traducao": "Go whistling off to the vacant lot,\nand you still may never again meet\na hero as astounding as yours truly!"}
+{"id": "b061.01834", "traducao": "Liz\nY-you're walking out, or whatnot?\nOn yours truly, whom you all adored?!{CAIXA}{17}"}
+{"id": "b061.01890", "traducao": "Whistle off to the vacant lot all you\nlike—you may never again encounter\na hero as astounding as yours truly!"}
 {"id": "b061.018EF", "traducao": "{PERS:0}\nWh-whoa, whoa, whoaaa!{CAIXA}That's risky territory,\nso let's leave it at that, okay?"}
 {"id": "b061.01957", "traducao": "{PERS:2}\nSeriously...\nWhere'd he even get a spotlight?"}
 {"id": "b061.01988", "traducao": "{PERS:3}\nO-okay, I understand,\nso please don't get so gloomy."}
 {"id": "b061.019BB", "traducao": "{PERS:4}\nThis sort of role is not my forte.\n{PERS:0}, you handle him..."}
 {"id": "b061.019EF", "traducao": "{PERS:5}\nThat shameless air of victimhood\ngrates upon my lofty pride."}
-{"id": "b061.01A73", "traducao": "Toka\nWowza!\nI am most deeply gratified!"}
-{"id": "b061.01E50", "traducao": "* Impact Science Research Institute!{CAIXA}* No door-to-door sales or newspapers!\n...is what it says."}
+{"id": "b061.01A73", "traducao": "Liz\nWowza!\nMost deeply gratified!"}
+{"id": "b061.01E50", "traducao": "* Mega-Impact Science Lab!{CAIXA}* No peddlers or newspaper solicitors!\n...reads the sign."}
 {"id": "b061.01FC7", "traducao": "{13}{COR:2}Lucifer Force{COR:0} learned!"}
 {"id": "b061.01FEE", "traducao": "* Summon Lucifer, a long-range aerial\ncombat golem, Type Zero, and return\nyour enemies to the light."}
 {"id": "b061.0205A", "traducao": "{13}{COR:2}Asgard 2 Force{COR:0} learned!"}
 {"id": "b061.02086", "traducao": "* Summon Asgard 2, a heavy-armored\ndefense golem, Type Three Custom,\nand crush your enemies flat."}
 {"id": "b061.02646", "traducao": "The One You've Been Waiting For\nOne... two... three...\nthe monk cut the cheese!"}
-{"id": "b061.02677", "traducao": "The One You've Been Waiting For\n...Now turn around, nice and slow.{CAIXA}If you so much as make a move that'd\nthrill the folks at home, my trigger\nfinger might slip, or whatnot!{CAIXA}It glows! It spins! It makes sounds!\nDraw it and sparks fly! Crimson ray gun!{CAIXA}Why, there may just unfold\nan utterly shocking scene,\nor whatnot!"}
+{"id": "b061.02677", "traducao": "The One You've Been Waiting For\n...Now turn around, nice and slow.{CAIXA}Try one stunt to thrill the folks at\nhome, and my trigger finger just might\nslip, or whatnot!{CAIXA}It flashes! It spins! It makes noise!\nDraw it and sparks fly—crimson ray gun!{CAIXA}One wrong move and things could get\nmighty shocking on screen, or whatnot!"}
 {"id": "b061.0294D", "traducao": "{PERS:2}\nAaaah!!"}
-{"id": "b061.0297E", "traducao": "Toka\nI-I'll scream for help!\nSomebody, somebodyyy!"}
-{"id": "b061.029BF", "traducao": "Toka\nTrespassers! Trespasserrrs!\nGuards, guards! Seize them!"}
-{"id": "b061.029F9", "traducao": "Gee\nGe-ge-geee, ge-ge-geee."}
+{"id": "b061.0297E", "traducao": "Liz\nD-don't make me scream!\nHelp! Somebodyyy!"}
+{"id": "b061.029BF", "traducao": "Liz\nTrespassers! Trespasserrrs!\nGuards, guards! To meee!"}
+{"id": "b061.029F9", "traducao": "Ard\nGe-ge-geee, ge-ge-geee."}
 {"id": "b061.02A13", "traducao": "{PERS:0}\n...Y-you're alive..."}
-{"id": "b061.02A4D", "traducao": "Toka\nEarthworms, mole crickets—they're alive,\nso they're super cool, or whatnot!{CAIXA}{17}"}
+{"id": "b061.02A4D", "traducao": "Liz\nEarthworms, mole crickets—all alive,\nand therefore super cool, or whatnot!{CAIXA}{17}"}
 {"id": "b061.02A91", "traducao": "Being alive is\nunbelievably wonderful,\nor whatnot!"}
-{"id": "b061.02AC2", "traducao": "{PERS:0}\nOh, I believe it just fine.\nMost people do.{CAIXA}—Anyway, what are you doing here?!\nWeren't you on board\nthe Heimdal Gazzo?"}
+{"id": "b061.02AC2", "traducao": "{PERS:0}\nPretty sure most people already\nbelieve that much.{CAIXA}Anyway, what are you doing here?!\nWeren't you on board\nthe Heimdal Gazzo?"}
 {"id": "b061.02B45", "traducao": "{PERS:2}\nYeah, we haven't seen them\nsince then."}
-{"id": "b061.02BA3", "traducao": "Toka\nNo! Don't bring that up!\nDon't pry into yours truly's past!"}
-{"id": "b061.02C20", "traducao": "Toka\nYes, on that fateful day...\nyours truly—"}
+{"id": "b061.02BA3", "traducao": "Liz\nStop! Don't reopen that wound!\nDon't pry into yours truly's past!"}
+{"id": "b061.02C20", "traducao": "Liz\nYes, on that fateful day...\nyours truly—"}
 {"id": "b061.02C5F", "traducao": "{PERS:0}\n(Oh, he's telling us all on his own.)"}
 {"id": "b061.02C92", "traducao": "{PERS:2}\n(He just wants someone to listen, right?\nLots of people are like that, y'know.)"}
-{"id": "b061.02D11", "traducao": "Toka\nLo and behold, I was not aboard\nthe Heimdal Gazzo, or whatnot..."}
-{"id": "b061.02D44", "traducao": "{PERS:0}\n—It was Odessa's final operation...\nAre you really even a member?"}
-{"id": "b061.02D81", "traducao": "Toka\nTruth be told, even yours truly\nhas his doubts.{CAIXA}{17}"}
-{"id": "b061.02DB5", "traducao": "Most likely, it's like this:\nthey value yours truly so much that\nthey kept me at DEFCON B, or whatnot!"}
+{"id": "b061.02D11", "traducao": "Liz\nBelieve it or not, I wasn't even\naboard the Heimdal Gazzo, or whatnot..."}
+{"id": "b061.02D44", "traducao": "{PERS:0}\nThat was Odessa's final operation...\nWere you even really a member?"}
+{"id": "b061.02D81", "traducao": "Liz\nTruth be told, even yours truly\nhas his doubts.{CAIXA}{17}"}
+{"id": "b061.02DB5", "traducao": "Most likely, they cherished yours truly\nso dearly they never took us past\nDEFCON B, or whatnot!"}
 {"id": "b061.02E00", "traducao": "{PERS:0}\nWell, with you two around,\nyou'd probably just get in the way."}
-{"id": "b061.02E49", "traducao": "Toka\nJust once, I wish I'd gotten to run\nan operation with Vinny..."}
-{"id": "b061.02E7B", "traducao": "Gee\nGe-geee..."}
+{"id": "b061.02E49", "traducao": "Liz\nJust once, I wish I could've run\nan operation with Vinny..."}
+{"id": "b061.02E7B", "traducao": "Ard\nGe-geee..."}
 {"id": "b061.02E9E", "traducao": "{PERS:2}\n(Come to think of it...){CAIXA}{17}"}
 {"id": "b061.02EBE", "traducao": "(I've never seen these guys\nactually working together\nwith the Odessa people.)"}
 {"id": "b061.02EFD", "traducao": "{PERS:0}\n(You're right...\nThey were probably just being used.)"}
 {"id": "b061.02F2B", "traducao": "{PERS:2}\n(Yikes, how pathetic...\nThat's just painful to watch.)"}
-{"id": "b061.02F6D", "traducao": "Toka\nI seem to be raking in sympathy votes,\nheaded for a landslide victory, but...{CAIXA}{17}"}
-{"id": "b061.02FCA", "traducao": "What yours truly desires\nis nothing of the sooort!{CAIXA}The dream yours truly would even aid\nterrorists to attain...\nIt is the infinite sea of stars!"}
+{"id": "b061.02F6D", "traducao": "Liz\nI seem to be raking in sympathy votes\nfor a landslide victory, yet...{CAIXA}{17}"}
+{"id": "b061.02FCA", "traducao": "Pity is NOT what yours truly craves!{CAIXA}The dream yours truly even aided\nterrorists to attain...\nis the boundless sea of stars!"}
 {"id": "b061.03031", "traducao": "{PERS:0}\n...Hey, are you feeling okay?!"}
-{"id": "b061.03064", "traducao": "Toka\nHow dare you! To a self-proclaimed man\nof sense, who's a stickler for decency!!"}
+{"id": "b061.03064", "traducao": "Liz\nHow dare you! To a self-styled man\nof sense and public decency!!"}
 {"id": "b061.030A1", "traducao": "{PERS:0}\nWell, you always come out with\nthe most outlandish stuff.{CAIXA}And why would people like you...\n...uh, colorful types\nside with the likes of Odessa?"}
-{"id": "b061.0310F", "traducao": "Toka\nDo you know the scent of earth\nand how yours truly feels, or whatnot?!{CAIXA}{17}"}
-{"id": "b061.03158", "traducao": "Lured in by a red tractor beam, now!\nWe expose the secret secrets\nof secret pasts!!"}
+{"id": "b061.0310F", "traducao": "Liz\nWhat do you know of the scent of soil\nor yours truly's heart, or whatnot?!{CAIXA}{17}"}
+{"id": "b061.03158", "traducao": "Drawn in by a red tractor beam, now!\nWe lay bare the secret secrets\nof our secret past!!"}
 {"id": "b061.031A0", "traducao": "{PERS:0}\nJust keep it short, please."}
-{"id": "b061.031BD", "traducao": "Toka\nWe engaged in terrorist activities\nin order to return home.{CAIXA}We will not do\nbad things anymore, or whatnot."}
-{"id": "b061.03207", "traducao": "{PERS:0}\nSee, you can do it when you try!\nWow, that was so concise!{CAIXA}—Is this the power of science?!"}
+{"id": "b061.031BD", "traducao": "Liz\nWe dabbled in terrorism solely\nto find a way back home.{CAIXA}Our days of villainy\nare behind us, or whatnot."}
+{"id": "b061.03207", "traducao": "{PERS:0}\nSee, you CAN do it when you try!\nWow, that was actually concise!{CAIXA}Is this the miracle of science?!"}
 {"id": "b061.0326A", "traducao": "{PERS:2}\n(Knock it off, {PERS:0}...\nYou're kinda making fun of science.)"}
-{"id": "b061.0329B", "traducao": "Toka\n—Science... Yes, science!\nScience has reformed me, or whatnot!"}
+{"id": "b061.0329B", "traducao": "Liz\nScience... Yes, science!\nScience has reformed me, or whatnot!"}
 {"id": "b061.032F6", "traducao": "{PERS:0}\nYou went way off track using science,\nand now you're saying this?"}
-{"id": "b061.03345", "traducao": "Toka\nYou don't believe me, or whatnot?!{CAIXA}All we want\nis to go back home!{CAIXA}If only that dream were fulfilled,\nwe'd be harmless, hale, and hearty,\nand your peace would be assured...{CAIXA}Things may get so peaceful that\nlife itself grows dull for you...\nor maybe, or maybe not, or whatnot...{CAIXA}Soon, the very concept of food fades,\nand as you fast from grain in a pit,\nyour sutra chanting grows fainter...{CAIXA}Wowza!\nJust picturing it, I feel enlightened!!"}
+{"id": "b061.03345", "traducao": "Liz\nYou doubt me, or whatnot?!{CAIXA}All we want\nis to go back home!{CAIXA}Grant that one dream, and we'll be\nharmless, hale, and hearty—your peace\nguaranteed forevermore...{CAIXA}Things may grow so peaceful that life\nitself bores you stiff...\nor maybe not, or whatnot...{CAIXA}Soon, the very concept of food fades\nas you fast from grain in a pit,\nchanting sutras in a fading whisper...{CAIXA}Wowza!\nJust picturing it, I've hit nirvana!!"}
 {"id": "b061.03462", "traducao": "{PERS:2}\nIs this really\ngonna be okay...?"}
-{"id": "b061.03483", "traducao": "{PERS:0}\nGuess we'll just have to trust him...{CAIXA}—So what exactly\ndo you want us to do?"}
-{"id": "b061.034F6", "traducao": "Toka\nWowza!\nI'm most humbly overjoyed, or whatnot!{CAIXA}Now then, gentlemen of the rogue squad!\nBe so kind as to guide yours truly\nthrough this place—my very home!"}
+{"id": "b061.03483", "traducao": "{PERS:0}\nGuess we'll just have to trust him...{CAIXA}So what exactly\ndo you want us to do?"}
+{"id": "b061.034F6", "traducao": "Liz\nWowza!\nBless your kind hearts, or whatnot!{CAIXA}Now then, my rogue-squad friends!\nBe so kind as to escort yours truly\nthrough my own humble home!"}
 {"id": "b061.0357D", "traducao": "{PERS:2}\nWhoa, so this place\nis actually your house..."}
 {"id": "b061.035A2", "traducao": "{PERS:0}\nHold on a second.{CAIXA}Then why on earth would you\nneed us to show you around?"}
-{"id": "b061.035D8", "traducao": "Toka\nI've been locked out.\nBy the security system.{CAIXA}At long last—the computers rebel!\nThis is prime hard sci-fi, or whatnot!\n...Curses, what a cunning move!{CAIXA}{17}"}
-{"id": "b061.036A4", "traducao": "But nevertheless!!\n'Nothing ventured, no orphans gained,'\nas a masked wrestler once put it!{CAIXA}Endure some hardship here and now,\nand later it's a breeze, or whatnot!"}
-{"id": "b061.0371C", "traducao": "{PERS:0}\nYou're both glitching, if you ask me.{CAIXA}—Well, whatever.\nI'll show you around, all right?\nSo go back home, or wherever!"}
-{"id": "b061.0378A", "traducao": "Toka\nI'm so mooooved!\nThree cheers for the young going home!"}
-{"id": "b061.037B7", "traducao": "Gee\nGek-ge-gek!"}
+{"id": "b061.035D8", "traducao": "Liz\nLocked out of my own lab.\nBy my own security system.{CAIXA}At long last—the machines rebel!\nGrade-A hard sci-fi, or whatnot!\n...Curses, it's got spunk!{CAIXA}{17}"}
+{"id": "b061.036A4", "traducao": "Still, to quote a certain masked\nwrestler: \"Nothing ventured,\nno orphans gained\"!{CAIXA}Endure a bit of hardship right now,\nand later it's a breeze, or whatnot!"}
+{"id": "b061.0371C", "traducao": "{PERS:0}\nLooks like both you and your system\nhave some corrupted wiring.{CAIXA}Fine, whatever. We'll walk you in—\njust pack up and head home already!"}
+{"id": "b061.0378A", "traducao": "Liz\nI'm so mooooved!\nThree cheers for hometown homecomings!"}
+{"id": "b061.037B7", "traducao": "Ard\nGek-ge-gek!"}
 {"id": "b061.03B91", "traducao": "{PERS:0}\nWhat is this?!"}
-{"id": "b061.03BD5", "traducao": "Toka\nOur interstellar UFO, built to take us\nback to the sea of stars, or whatnot!"}
+{"id": "b061.03BD5", "traducao": "Liz\nOur interstellar UFO, built to carry us\nback to the sea of stars, or whatnot!"}
 {"id": "b061.03C0D", "traducao": "{PERS:2}\nThe sea of stars...?\nJust what are you guys, anyway?"}
-{"id": "b061.03C3B", "traducao": "Toka\nA full, unabashed reveal of all my\ndazzling details, or whatnot!{CAIXA}Hidden in this awesome, voluptuous bod,\na status most enviable indeed...\nWhat on earth could it be..."}
+{"id": "b061.03C3B", "traducao": "Liz\nTime for a full, unvarnished reveal\nof my dazzling origins, or whatnot!{CAIXA}What enviable pedigree lies veiled\nwithin this awesome, voluptuous bod?\nBrace yourselves, for it is..."}
 {"id": "b061.03CAD", "traducao": "{PERS:0}\nYou're rambling. And once again,\nyou've left everyone in the dust."}
-{"id": "b061.03CD8", "traducao": "Toka\n(Abridged)—And so...{CAIXA}We are aliens from Planet Lizard\nwho just dropped in, carefree,\non a whim, or whatnot.{CAIXA}Some would call it crash-landing."}
-{"id": "b061.03D37", "traducao": "{PERS:2}\nNo way?!\nSo you're aliens!{CAIXA}No wonder\nyour worldview seemed totally bonkers!"}
+{"id": "b061.03CD8", "traducao": "Liz\n(Abridged)—And there you have it!{CAIXA}We are aliens from Planet Lizard\nwho breezed in on a carefree whim,\nor whatnot.{CAIXA}Some might call it crash-landing."}
+{"id": "b061.03D37", "traducao": "{PERS:2}\nNo way?!\nSo you're actual aliens!{CAIXA}No wonder everything about you\nfelt completely out of this world!"}
 {"id": "b061.03DC5", "traducao": "{PERS:0}\nOkay. Fire on the invaders."}
-{"id": "b061.03DFD", "traducao": "Toka\nWhat's the big idea, all of a sudden?!\nThat's not very nice."}
-{"id": "b061.03E34", "traducao": "Gee\nGe-gek-geee!\nGek-ge-geee!"}
-{"id": "b061.03EB7", "traducao": "Toka\nAt any rate...{CAIXA}No rescue rangers will come all the way\nto a backwater outside the Planetary\nFederation, or whatnot...{CAIXA}Which means\nwe have to handle it ourselves,\nwith our own strength, or whatnot.{CAIXA}Am I being paranoid?\nI'm not, right?"}
-{"id": "b061.03F72", "traducao": "Gee\nGeee..."}
-{"id": "b061.03FA5", "traducao": "{PERS:0}\nHowever it came about,\nif it gets you home, I'm happy to help.{CAIXA}Let's banish you from Planet F...\n—I mean,\nsend you on your way."}
+{"id": "b061.03DFD", "traducao": "Liz\nH-hey, what's the big idea?!\nLet's keep things civilized!"}
+{"id": "b061.03E34", "traducao": "Ard\nGe-gek-geee!\nGek-ge-geee!"}
+{"id": "b061.03EB7", "traducao": "Liz\nAt any rate...{CAIXA}No rescue rangers are flying out to\nsome uncharted backwater outside the\nPlanetary Federation, or whatnot...{CAIXA}Which leaves us no choice\nbut to get home under our own power,\nor whatnot.{CAIXA}Wait—am I being paranoid?\nTell me I'm not!"}
+{"id": "b061.03F72", "traducao": "Ard\nGeee..."}
+{"id": "b061.03FA5", "traducao": "{PERS:0}\nWhatever your story is, if it gets\nyou home, we're happy to help.{CAIXA}Let's deport you from Planet F...\ner, I mean,\nsend you on your way."}
 {"id": "b061.04024", "traducao": "{PERS:2}\nThis way, everybody wins!"}
-{"id": "b061.04099", "traducao": "Toka\nMy ace in the hole, the 'space engine,'\nis already installed.{CAIXA}All that's left is to board, or whatnot!"}
+{"id": "b061.04099", "traducao": "Liz\nMy pride-and-joy \"space engine\"\nis already bolted in and primed.{CAIXA}All that's left is to board, or whatnot!"}
 {"id": "b061.0452F", "traducao": "{PERS:0}\nWhat's this?!"}
-{"id": "b061.04544", "traducao": "Toka\nIndeed, it's the security system\nyours truly installed, or whatnot!"}
+{"id": "b061.04544", "traducao": "Liz\nIndeed, the very security system\nyours truly installed, or whatnot!"}
 {"id": "b061.045F1", "traducao": "{PERS:2}\nThen hurry up\nand do something about it!"}
-{"id": "b061.04611", "traducao": "Toka\nThe computer's rebelled! It won't even\nrecognize its own master, or whatnot!{CAIXA}{17}"}
-{"id": "b061.0467C", "traducao": "At last, the hard sci-fi\nreally kicks in, or whatnot!"}
+{"id": "b061.04611", "traducao": "Liz\nThe computer's rebelled! Won't even\nrecognize its own master, or whatnot!{CAIXA}{17}"}
+{"id": "b061.0467C", "traducao": "At last, the hard sci-fi\nshifts into high gear, or whatnot!"}
 {"id": "b061.046A8", "traducao": "{PERS:0}\nWhat's this 'hard sci-fi' stuff?\nYou've been saying it this whole time..."}
-{"id": "b061.046F9", "traducao": "Toka\nHard, soft...\n—Somewhere in the middle?"}
-{"id": "b061.04788", "traducao": "{PERS:0}\nNever mind whatshisname.\nWe'll shut it down ourselves."}
-{"id": "b061.047EC", "traducao": "Toka\nI remember that reaction,\nor whatnot!"}
+{"id": "b061.046F9", "traducao": "Liz\nHard, soft...\nMedium, maybe?"}
+{"id": "b061.04788", "traducao": "{PERS:0}\nLeave Mr. Whatnot to himself.\nWe'll shut it down on our own."}
+{"id": "b061.047EC", "traducao": "Liz\nI remember that exact reaction,\nor whatnot!"}
 {"id": "b061.04BE9", "traducao": "{PERS:0}\nWh-what's happening?!"}
-{"id": "b061.04C2F", "traducao": "Toka\nNow, breaking its forbidden silence,\nBulgogidon awakens!"}
-{"id": "b061.04C63", "traducao": "{PERS:2}\nBulgogidon... You mean the one\nyou bring up at every chance you get?"}
-{"id": "b061.04CC8", "traducao": "Toka\nPrecisely!{CAIXA}Symbol of destruction, adorned with\nferocity and wonder—Bulgogidon of the\nseductive pose! And it's right here!{CAIXA}Bulll-gooo-giii-dooon!{CAIXA}{17}"}
+{"id": "b061.04C2F", "traducao": "Liz\nNow, shattering its forbidden silence,\nBulgogidon awakens!"}
+{"id": "b061.04C63", "traducao": "{PERS:2}\nBulgogidon...? You mean THE Bulgogidon\nyou bring up every chance you get?"}
+{"id": "b061.04CC8", "traducao": "Liz\nPrecisely!{CAIXA}Avatar of ruin, draped in ferocity and\nwonder—Bulgogidon of the sultry pose!\nStanding before you right now!{CAIXA}Bulll-gooo-giii-dooon!{CAIXA}{17}"}
 {"id": "b061.04D4E", "traducao": "Now, everyone, all together!\nBulll-gooo-giii-dooon!!"}
-{"id": "b061.04D7C", "traducao": "Gee\nGek-ge-ge-ge, geee—!"}
+{"id": "b061.04D7C", "traducao": "Ard\nGek-ge-ge-ge, geee—!"}
 {"id": "b061.04DAF", "traducao": "{PERS:2}\nBut hey...\nisn't the computer here broken?{CAIXA}{17}"}
 {"id": "b061.04DFD", "traducao": "Then how would it even know\nwho's a friend\nand who's an enemy?"}
-{"id": "b061.04EC7", "traducao": "Toka\nH-help meeee!\nMy big, reliable buddy!"}
+{"id": "b061.04EC7", "traducao": "Liz\nH-help meeee!\nSave me, big dependable hero!!"}
 {"id": "b061.04F4B", "traducao": "{PERS:0}\nWhy am I stuck cleaning up\nafter you this much?!"}
-{"id": "b061.05256", "traducao": "Toka\nWaaah...\nMy Bulgogidon..."}
+{"id": "b061.05256", "traducao": "Liz\nBwaaah...\nMy sweet Bulgogidon..."}
 {"id": "b061.052DE", "traducao": "{PERS:0}\nWe barely managed to win.\nGive it up."}
-{"id": "b061.05306", "traducao": "Toka\nFarewell...{CAIXA}To the great big guy\nwho taught us justice\nand courage...{CAIXA}...Bulgogidon!!"}
+{"id": "b061.05306", "traducao": "Liz\nFarewell...{CAIXA}To the great big guy\nwho taught us justice\nand courage...{CAIXA}...Bulgogidon!!"}
 {"id": "b061.0536D", "traducao": "{PERS:0}\n(...Great big... guy...?){CAIXA}...Don't get emotionally\ninvested in weird things.\nLet's hurry."}
-{"id": "b061.05916", "traducao": "Toka\nWowza...!{CAIXA}Seeing it up close, I could just\nswoon, or whatnot... or not swoon,\nor whatnot...{CAIXA}As expected of the space engine\ndesigned by yours truly, Brute Force!\nTo make a shape like this fly..."}
+{"id": "b061.05916", "traducao": "Liz\nWowza...!{CAIXA}Up close, it's enough to make me swoon,\nor whatnot... or not, or whatnot...{CAIXA}Behold my custom space engine, Brute\nForce! Getting a shape like THIS\nairborne—oh, I amaze myself!"}
 {"id": "b061.059F0", "traducao": "{PERS:0}\nLet's get right to it—the test run\nand the real thing all at once!"}
-{"id": "b061.05A43", "traducao": "Toka\nYou say some scary stuff\nso casually..."}
+{"id": "b061.05A43", "traducao": "Liz\nMan, you say some terrifying stuff\nwith a straight face..."}
 {"id": "b061.05C9A", "traducao": "{PERS:2}\nWh-what is it?\nMaybe they're doggy debt collectors?{CAIXA}Did you borrow from some\nanimal loan shark or something?"}
-{"id": "b061.05D02", "traducao": "Toka\nWhy would anyone be hounding\nus for debts, or whatnot?!{CAIXA}If anything, these fellows are my sworn\nbrothers, who adore the ideal scientist.\nA giddy, blushing band bound by fate!"}
+{"id": "b061.05D02", "traducao": "Liz\nWhy would debt collectors be hounding\nUS, or whatnot?!{CAIXA}Nay, call them sworn brothers who\nadore the ideal scientist—a giddy,\nbashful fellowship bound by fate!"}
 {"id": "b061.05D76", "traducao": "{PERS:0}\nSo, in short...\nthey're acquaintances?"}
-{"id": "b061.05D9D", "traducao": "Toka\n—More like comrades, or whatnot!{CAIXA}They volunteered to help\nsend us off on our journey home,\nor whatnot!"}
-{"id": "b061.05DF2", "traducao": "Gee\nGek-geee."}
+{"id": "b061.05D9D", "traducao": "Liz\nBetter yet—comrades, or whatnot!{CAIXA}Kind volunteers pitching in to send\nus off toward our distant homeland,\nor whatnot!"}
+{"id": "b061.05DF2", "traducao": "Ard\nGek-geee."}
 {"id": "b061.05E06", "traducao": "{PERS:2}\nWho knew you had a following (?)\nin such weird places."}
 {"id": "b061.05E4E", "traducao": "{PERS:0}\n(I can only assume nature stepped in\nsomehow to keep the ecosystem intact...){CAIXA}{17}"}
 {"id": "b061.05EA4", "traducao": "So what now?\nAre you taking them with you?"}
-{"id": "b061.05EC9", "traducao": "Toka\nSad as it is to part,\nwe cannot stay, or whatnot.{CAIXA}If it is our fate to go,\nthen it's theirs to stay and watch over.\nWe entrust Filgaia to these fellows!"}
+{"id": "b061.05EC9", "traducao": "Liz\nSad as parting is,\nstay we cannot, or whatnot.{CAIXA}If our destiny is to depart,\ntheirs is to remain and stand watch.\nTo these fellows, we entrust Filgaia!"}
 {"id": "b061.05F31", "traducao": "{PERS:0}\nWow. That's really cool.{CAIXA}Though I'm not sure you get to hand\nour planet off without asking."}
-{"id": "b061.05FFA", "traducao": "Toka\nThe sea of space is a sea of stars!{CAIXA}'Break up, cut loose'—that's what you\nsay at liftoff! Seen off by my admirers,\nnow onward! To the sea of stars!!"}
-{"id": "b061.061BE", "traducao": "Toka\nToka's flyyyiiing awaaay!"}
+{"id": "b061.05FFA", "traducao": "Liz\nThe ocean of space is a sea of stars!{CAIXA}\"Part ways, cut ties\"—words meant for\nliftoff! Cheered on by my admirers,\nonward we soar—to the sea of stars!!"}
+{"id": "b061.061BE", "traducao": "Liz\nLiz is flyyyiiing awaaay!"}
 {"id": "b061.06362", "traducao": "{PERS:2}\nHe's gone."}
 {"id": "b061.0660F", "traducao": "{PERS:0}\nWhat's this?"}
 {"id": "b061.06735", "traducao": "{PERS:2}\nWhoa, could this be\na UFO part or something?"}
 {"id": "b061.067EF", "traducao": "{PERS:0}\nWhoa!\nEveryone, clear out at full speed!"}
-{"id": "b061.06B56", "traducao": "Toka\nOur souls were dragged down by\nFilgaia's gravity, or whatnot..."}
-{"id": "b061.06CAA", "traducao": "Toka\nI'm so mad I'm shaking, or whatnot..."}
-{"id": "b061.06CCB", "traducao": "Toka\nIf you never give up,\nyou'll find a way, or whatnot!"}
-{"id": "b061.06CF7", "traducao": "Gee\nGe-ge-ge-ge-ge-ge, geee."}
-{"id": "b061.06D0C", "traducao": "Gee\nGek-geee.\nGek-gek-gek-geee."}
+{"id": "b061.06B56", "traducao": "Liz\nOur souls were weighed down by\nFilgaia's gravity, or whatnot..."}
+{"id": "b061.06CAA", "traducao": "Liz\nI'm trembling with fury here,\nor whatnot..."}
+{"id": "b061.06CCB", "traducao": "Liz\nNever give up, and you'll find a way,\nor whatnot!"}
+{"id": "b061.06CF7", "traducao": "Ard\nGe-ge-ge-ge-ge-ge, geee."}
+{"id": "b061.06D0C", "traducao": "Ard\nGek-geee.\nGek-gek-gek-geee."}
 {"id": "b061.06D28", "traducao": "１．Balloon, Gorm, Blue Book"}
 {"id": "b061.06D42", "traducao": "２．Bogey, Gorm, Blue Book"}
 {"id": "b061.06D5D", "traducao": "３．Balloon, Kobold, Blue Book"}
@@ -9287,8 +9287,8 @@
 {"id": "menu.0EC34", "traducao": "Tarasque"}
 {"id": "menu.0EC5C", "traducao": "Crystal"}
 {"id": "menu.0EC84", "traducao": "Demon King Angolmois"}
-{"id": "menu.0ED24", "traducao": "Toka"}
-{"id": "menu.0ED4C", "traducao": "Gee"}
+{"id": "menu.0ED24", "traducao": "Liz"}
+{"id": "menu.0ED4C", "traducao": "Ard"}
 {"id": "menu.0ED74", "traducao": "Undine"}
 {"id": "menu.0ED9C", "traducao": "Alphael"}
 {"id": "menu.0EDC4", "traducao": "Right Leg"}

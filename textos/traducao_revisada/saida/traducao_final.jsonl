@@ -108,7 +108,7 @@
 {"id": "b001.02A7E", "traducao": "{PERS:2}\nOf course!{CAIXA}Like, even when it's super noisy,\nyou can still pick out your own name,\nor the voice of someone you like, right?{CAIXA}That's kind of like magic, too.\n—Get it?"}
 {"id": "b001.02AFF", "traducao": "Hmm... I don't really get it."}
 {"id": "b001.02B17", "traducao": "{PERS:2}\n...Oh. Okay.{CAIXA}But you'll get it someday.\nMagic is something anyone can use,\nand—{CAIXA}it's a power that can do anything..."}
-{"id": "b001.02BEA", "traducao": "{13}{14}{COR:6}If only I'd used it right... Yes,\neven back then...{PAUSA:60}{PAUSA:60}{PAUSA:60}{17}"}
+{"id": "b001.02BEA", "traducao": "{13}{14}{COR:6}If only I'd used it right... Yes,\n{13}even back then...{PAUSA:60}{PAUSA:60}{PAUSA:60}{17}"}
 {"id": "b001.02C52", "traducao": "{PERS:2}\nEven I\ncan use magic!{CAIXA}I can be just like Sis!\nSo I won't quit halfway!\nI won't give up!"}
 {"id": "b001.0317F", "traducao": "* It's locked."}
 {"id": "b001.031E9", "traducao": "Village Chief\nWe've tried all sorts of things,\nbut none of it did a lick of good..."}
@@ -7042,7 +7042,7 @@
 {"id": "b077.020E8", "traducao": "Lucied\nWhatever form it may take,\npower itself is neither good nor evil.{CAIXA}It becomes good or evil\nthrough the one who wields it.\nThe same is true of Desire.{CAIXA}What you wish for\nis of the same nature as Anastasia's.{CAIXA}A pleasing Desire...\nA Desire worthy of my flesh and blood!"}
 {"id": "b077.021A1", "traducao": "{PERS:0}\nLucied..."}
 {"id": "b077.021B7", "traducao": "Lucied\nYour heart's power to desire...\nClad in strong Desire, I make it power.{CAIXA}When you seek power,\ncall my name.{CAIXA}For the \"ordinary life\" you wish for,\nI shall be the blade that sweeps away\nevery calamity that stands before you.{CAIXA}Strong human Desire is my power.\nI am the Guardian of Desire...\nLucied...{CAIXA}I will stand with you\nuntil the day Desire runs dry..."}
-{"id": "b077.022E2", "traducao": "{13}{COR:2}Special Skill Demon Sword Lucied{COR:0}\nobtained!"}
+{"id": "b077.022E2", "traducao": "{13}{COR:2}Special Skill Demon Sword Lucied{COR:0}\n{13}obtained!"}
 {"id": "b077.0240F", "traducao": "{PERS:1}\nYou okay, {PERS:0}?"}
 {"id": "b077.02426", "traducao": "{PERS:2}\nYou just vanished all of a sudden!\nYou had me worried sick!"}
 {"id": "b077.0244D", "traducao": "{PERS:0}\nSorry for making you worry.{CAIXA}Lucied, the Guardian of Desire,\ncalled me to him.{CAIXA}And he lent me his power."}
